@@ -1,1 +1,4 @@
-Welcome to the Repository_TSDWAD wiki!
+# Análisis de mercado
+
+Estuvimos analizando diversos sitios de veterinarias y vimos que en la mayoría de los casos ofrecen servicio solo de petshop y no tiene servicio para cargar datos del animal y gestionar sus consultas veterinarias, ver historiales clínicos, calendarios de vacunación y desparasitación, turnos, medicaciones, datos relevantes para la atención, visualizar cartilla médica de especialidades, además de poder cargar la foto de cada mascota en su perfil de cliente. Por ello creemos que nuestro aporte sería poder integrar todas estas características en una misma plataforma generando que nuestro producto destaque del resto y ofrezca una mejora en la experiencia del usuario.
+Estamos en proceso de analizar la terminología que usaremos en la aplicación para que el lenguaje sea mas amigable para los usuarios que consideran a los animales como miembros de su familia. Como ejemplo utilizar la palabra “guardián” en referencia al termino “dueño”.
