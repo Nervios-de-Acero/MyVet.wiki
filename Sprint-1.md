@@ -1,4 +1,4 @@
-Reuniones del Sprint 1
+# Reuniones del Sprint 1
 
 -Primera Reunión 
 Creadas las historias de usuarios, se repartieron la creación de tareas para cada una de las HU.
