@@ -18,7 +18,7 @@ Se realizó una reunión con todo el team developer para revisar las tareas pend
 ### 8/11
 Se realizó una pequeña reunión del Scrum Master con un miembro del team developer para ponerlo al tanto de todo lo que se habló en la reunión anterior y guiarlo con sus tareas de BD y consulta con Python
 
-### ### 9/11
+### 9/11
 Se realizó una reunión con algunos miembros del team developer y el Scrum Master, reveer puntos en las tareas que les correspondian de BD y Python y guiarlos con las mismas, también se verificó que hay que corregir los diagramas de BD y el DER
 
 ### 10/11
