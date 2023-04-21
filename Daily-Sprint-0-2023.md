@@ -1,4 +1,4 @@
-#14/04
+# 14/04
 * Se debatió sobre la metodología de trabajo
 * Se presento el proyecto al nuevo integrante
 * Se reviso el repositorio del proyecto
