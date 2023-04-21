@@ -1,4 +1,6 @@
 # Sprint 0
+El Sprint 0 se trabajo de forma conjunta en diferentes reuniones.
+
 
 ## 14/04
 * Se debatió sobre la metodología de trabajo
@@ -43,3 +45,11 @@
 * Se brindó ayuda a un miembro del equipo de desarrollo a realizar una HU asignada
 * Se brindó ayuda a varios miembros del equipo de desarrollo a instalar las herramientas con las que trabajaremos Nodejs, Typescrip, Angular.
 
+## 21/04
+* Un miembro del equipo de desarrollo habló con un especialista de Base de datos (MySQL) para corroborar que estuviéramos encaminados con los diagramas
+* Se realizó una explicación de lo hablado con el especialista a los miembros del equipo en reunión
+* Se terminó el diagrama de Base de Datos
+* Se realizó un debate sobre el diagrama de clases al momento de continuarlo
+* A pedido de un miembro del equipo se le revisó la HU redactada para ver si estaba bien redactada
+* Se terminó el diagrama de clases
+* Se repasó que esté todo terminado y subido al repositorio para dar por finalizado el Sprint 0.
