@@ -1,0 +1,19 @@
+- Flujo de compra de usuario registrado desde el carrito
+- Flujo de compra de usuario registrado desde vista detallada del producto
+- Flujo de compra de usuario no registrado desde el carrito
+- Flujo de compra de usuario no registrado desde vista detallada del producto
+- Realización de pedidos por whatsapp 
+- Finalización de compra por whatsapp
+- Añadir o quitar de la lista de deseos
+- Añadir o quitar de favoritos
+- Elegir método de pago
+- Visualizar información detallada del producto
+- Elegir métodos de envío
+- Acceder a historial compras
+- Ver historial de búsquedas
+- visualizar los productos cargados en el carrito de compras
+- Buscar por categoría (Alimentos, Juguetes, Camas e indumentarias, Accesorios, Higiene y Belleza, Salud (pipetas, desparasitantes), Casas y Cuchas, Bebederos y Comederos, Peceras-Acuarios-Accesorios )
+- Buscar por animal (Perro, Gato, Aves, Peces, Animales pequeños(hamster, conejos))
+- ver promociones y ofertas
+- Buscar por filtros de navegación (Alimentos secos- húmedos- medicados, Marcas(opciones de marcas), Edad cachorro-senior-adulto, Tamaño pequeño-mediano-grande, Peso (opciones de peso))
+-Se reabrieron HU del proyecto MyVet del año pasado que involucraban este módulo
