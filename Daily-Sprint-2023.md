@@ -189,3 +189,138 @@ OBSERVACIONES:
 
 BLOQUEANTES:
 * Ninguno
+
+## 26/05
+
+### Hernan:
+
+TAREAS REALIZADAS:
+
+* Presencié la clase de programación en la cual evacuaron dudas acerca de la instalacion y creacion del proyecto en angular.
+* Cree el script de la base de datos de myvet_ecommerce y lo subi al repositorio.
+* Cree las tablas intermedias que me habian sido asignadas
+* Cree una nueva rama personal dev_hernan2023 asociada a la rama Develop, y elimine mi anterior rama desarrolladorHernan
+
+OBSERVACIONES:
+* Necesitamos repasar como equipo Angular y typescript para poder avanzar al unísono.
+* Hay que repasar algunos conceptos de git/github.
+
+BLOQUEANTES:
+* Ninguno
+
+
+### Aylen:
+
+TAREAS REALIZADAS:
+* Hice la tabla producto_sucursales y la agregué al script.
+* Empecé a ver material de Angular.
+
+OBSERVACIONES:
+* Hice un PR a Develop (#187) y le solicité a Flor que hiciera la review.
+* La review fue aprobada y se hizo el merge a Develop.
+* Issue [#TK47 - Creación de tabla intermedia producto_sucursales#176](https://github.com/Yanina-Unrein/MyVet_TSDWAD/issues/176) cerrada.
+* Yani entró por mí a la clase y dió mi presente ❤️
+
+BLOQUEANTES:
+* Necesito estudiar más el material de Angular y TypeScript para empezar a trabajar.
+* No pude ir a clase o asistir al meet de hoy porque tuve que ir a hacerme estudios.
+
+###Uriel:
+
+TAREAS REALIZADAS_
+* Eliminé la rama que utilicé el año pasado y creé una nueva.
+* Actualicé mi dicha rama para que esté al día con todo lo trabajado
+* Creé las tablas que me fueron asignadas en el script de la DB.
+* Hice un merge del progreso hecho en dicha DB.
+* Deje mi rama actualizada con todos los nuevos cambios.
+
+OBSERVACIONES:
+* Recibí mucha ayuda por parte del equipo por el grupo de WhatsApp.
+
+BLOQUEANTES:
+* Estuve todo el día fuera de mi casa cursando.
+
+
+### Yani:
+
+TAREAS REALIZADAS:
+* presté atención a la clase de la comisión 3 que nos tocaba hoy ya que hablaban de material sobre angular y cómo trabajar con las ramas, importante para el proyecto.
+* hice pull origin main para traer el script de la BD
+* hice meet para ayudar a miembros del equipo a realizar la tarea asignada del subir las tablas al repositorio
+* hice pull origin Develop para traer los cambios a mi rama de las tablas subidas por mis compañeros en el meet
+* subí mi tabla y pregunte quien estaba disponible del equipo develop para hacer una revisión de merge y fusionar con la rama Develop
+
+OBSERVACIONES:
+* creo que el equipo necesita una reunión previa para revisar conceptos de git, github
+* creo que que vendría bien una reunión practica de angular grupal antes de proceder con la creación de los módulos de la app
+* recalcó la predisposición del grupo para reuniones explicativas 
+
+BLOQUEANTES:
+* no prescindir de todo el dia para hacer las cosas o estudiar debido al trabajo
+
+
+### Noe:
+
+TAREAS REALIZADAS:
+* Revise el material de la plataforma. 
+* Busque material de Typescript en youtube y mire un par de videos.
+* Compartí un video corto que me pareció interesante, de typescript, con mis compañeros.
+* Participe de la clase del día (Angular) que estuvo muy interesante.
+* Busque material de angular en youtube.
+* Participe de una breve reunión con mis compañer@s para subir y confirmar las tablas creadas para el script de BD.
+* Traje los cambios a mi rama que se generaron en la creación de script de BD y la carga de sus tablas.
+* Pase al script creado de BD, la tabla “Usuario” que tenía realizada en borrador.
+* Deje mi rama actualizada con todos los nuevos cambios.
+
+OBSERVACIONES:
+* Recibí ayuda del equipo en mis dudas.
+* El equipo como siempre, organizado.
+
+BLOQUEANTES:
+* Tuve un inconveniente con la conexión a internet.
+
+
+### Emi:
+
+TAREAS REALIZADAS:
+* Asistí a la clase sincrónica del módulo Programador Web
+* Estudié Typescript
+* Tuvimos una reunión espontánea con algunxs de lxs miembros del equipo para terminar de realizar tareas
+* Con ayuda de la compañera Yanina, actualicé el proyecto de manera local e hice un commit en GitHub dónde subí al script de SQL las tablas “categorías” y ”medios_pago”
+
+OBSERVACIONES:
+* el equipo compartió material de estudio interesante
+* aprobé el merge de una compañera
+
+BLOQUEANTES:
+* tuve que esperar hasta tarde para poder subir las tablas porque aún no estaba subido el script
+* tuve que hacer tareas extras en mi trabajo por lo que eso me demoró y desgastó
+
+
+### Flor:
+
+
+TAREAS REALIZADAS:
+* Vi la clase de hoy que aclaraba cuestiones en cuanto al proyecto.
+* Subí la tabla “Venta” al repositorio.
+* Realicé una revisión a una compañera y aprobé el pull request.
+
+OBSERVACIONES:
+* Ninguna
+
+BLOQUEANTES:
+* Ninguno
+
+### Santi:
+
+TAREAS REALIZADAS:
+* investigué acerca de SPA angular con el objetivo de preparar el proyecto
+* terminé de confeccionar la tabla de creación de “sucursales” de la BDD
+* hice pull del proyecto modificado con angular
+* hice push de la tabla sucursales de BDD correspondiente a la TK46
+
+OBSERVACIONES:
+* Ninguna
+
+BLOQUEANTES:
+* Ninguno
