@@ -1,3 +1,4 @@
-* Se retiro un miembro del equipo de la carrera
+* Se retiro un miembro del equipo de la carrera Jeanette STRANIERI que venia del primer año 2022
 * Se incorporo un miembro nuevo al equipo Santiago PEIRONI
 * Seguimos trabajando en el proyecto arrancado el año pasado
+* Abandono el proyecto un miembro del equipo Paula Virginia LEYES en el sprint 1
