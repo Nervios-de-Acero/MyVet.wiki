@@ -10,3 +10,21 @@ Además se realizaron las siguientes tareas:
 - Se elaboró una lista de tareas pendientes a partir de la documentación.
 - Se decidió que la venta offline será por whatsapp business.
 - Se revisó el repositorio del proyecto y la devolución del sprint 2 para ver qué tareas quedaron por corregir.
+
+
+# :clipboard: Sprint 01 
+
+### :date: 24/04/2023
+
+SPRINT PLANNING
+Se realizó una reunion de todo el equipo en la cual:
+* terminamos de instalar las herramientas de trabajo entre todos
+* repasamos las rúbricas del sprint 1
+* se creó el milestone del Sprint 1
+* dividimos tareas de creacion de scripts con python.
+* dejamos en el foro una pregunta con respecto a la rúbrica de Python
+* Se dejó hecha una historia de usuario para que cada miembro cargue una task relacionada al script que le toca hacer.
+
+
+
+
