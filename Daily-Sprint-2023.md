@@ -423,3 +423,94 @@ OBSERVACIONES:
 
 BLOQUEANTES:
 * Ninguno
+
+
+
+## 28/04
+
+### Hernan:
+
+TAREAS REALIZADAS:
+* No realice ninguna actividad del ISPC
+
+OBSERVACIONES:
+* Ninguna
+
+BLOQUEANTES:
+* Tuve mucho trabajo
+
+
+### Aylen:
+TAREAS REALIZADAS:
+* No realicé ninguna tarea del ISPC hoy.
+
+OBSERVACIONES:
+* Nada relevante de mi parte.
+
+BLOQUEANTES:
+* No pude asistir a la meet del día de ayer y estuve con mucho trabajo estos días por lo que no pude ver nada de angular tampoco.
+
+### Yani:
+
+TAREAS REALIZADAS:
+* No realice ninguna actividad del ISPC
+
+OBSERVACIONES:
+* Ninguna
+
+BLOQUEANTES:
+* Tenía trabajo acumulado y enfoque mi dia en eso.
+
+
+### Noe:
+
+TAREAS REALIZADAS:
+* Mire videos de Angular .
+
+OBSERVACIONES:
+* No pude comprender ya que al seguir el video me quedó la práctica con un error sin poder resolver.
+* Se me complico seguir avanzando.
+
+BLOQUEANTES:
+* Falta de tiempo por trabajo, estudio y vida en general.
+* Contratiempos, imprevistos.
+
+
+### Emi:
+
+TAREAS REALIZADAS:
+* Estudié Typescript y Angular
+* Avancé con los contenidos en ISPC
+
+OBSERVACIONES:
+* el equipo compartió material de estudio interesante
+
+BLOQUEANTES:
+* Tuve un mal día en el trabajo y eso me desanimó bastante
+
+
+
+### Flor:
+
+TAREAS REALIZADAS:
+* Estudié Angular
+* Estudié TypeScript
+* Avancé con temas del Ispc
+
+
+OBSERVACIONES:
+* Ninguna
+
+BLOQUEANTES:
+* Ninguno
+
+
+### Santi:
+TAREAS REALIZADAS:
+* Estudié: ¿Qué es un componente en Angular?
+
+OBSERVACIONES:
+* Ninguna
+
+BLOQUEANTES:
+* Ninguno
