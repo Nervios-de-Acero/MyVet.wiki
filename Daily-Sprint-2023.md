@@ -61,5 +61,131 @@ El Sprint 01 se trabajo de forma conjunta en diferentes reuniones.
 
 ## 25/04
 
-### Hernan
+### Hernan:
 
+TAREAS REALIZADAS:
+* Repase sentencias y relaciones en SQL.
+* Revise el diagrama de la base de datos encontrando un error a corregir, mencionandolo en el equipo y asignandome su resolución.
+* Cree las TK para la creación de las tablas producto_categoria y detalle_venta.
+
+
+OBSERVACIONES:
+* Se resolvieron dudas del equipo sobre las tareas a realizar.
+
+BLOQUEANTES:
+* Ninguno
+
+### Aylen:
+
+TAREAS REALIZADAS:
+* Eliminé mi rama vieja de manera local y remota.
+* Eliminé la rama sin usar de Jane de manera local y remota.
+* Eliminé las ramas locales en desuso.
+
+OBSERVACIONES:
+* Creé la task #TK47 - Creación de tabla intermedia producto_sucursales #176.
+* Participé en una meet con mis compañeros para eliminar ramas viejas.
+* El equipo se ayudó entre sí a eliminar las ramas.
+* Creé la rama dev_aylen2023 desde Develop. 
+
+BLOQUEANTES:
+* * No puedo subir mi parte del script hasta que hayan subido el archivo para completar.
+* * No pude adelantar mucho  de Angular porque hoy fui a la oficina presencial.
+
+### Uriel:
+
+TAREAS REALIZADAS
+* No pude avanzar con las tareas
+
+OBSERVACIONES:
+* Ninguna
+ 
+BLOQUEANTES:
+* Estuve ocupado con cosas de la facultad.
+
+
+### Yani:
+
+
+TAREAS REALIZADAS:
+* revisé material de MySQL para refrescar.
+* Creé en MySQL Workbench el script para trabajar, creé la base de datos myvet.
+* Creé la tabla asignada Tarjeta_De_Pago en el diagrama de la base de datos, nombrada tarjeta_de_pago.
+* Ayude a un miembro del equipo de desarrollo con dudas sobre MySQL.
+* Creé mi tarea en el repositorio de la creación de la BD.
+* Realice un meet para ayudar a otro miembro del equipo con sus dudas de MySQL.
+* Elimine mi rama local y la rama vieja del repositorio que ya no voy a utilizar.
+* utilice la rama Develop y creé mi nueva rama dev_yani2023.
+
+OBSERVACIONES:
+* el equipo se ayudó pasando material para revisar de angular, typescript y javascript de muy buena utilidad
+* la predisposición de los miembros para ayudarse
+
+BLOQUEANTES::
+* comencé tarde debido a mi trabajo
+* terminé mi tarea de la BD pero sin el script grupal no la puedo subir y cerrar
+
+### Noe:
+
+
+
+TAREAS REALIZADAS:
+* Revisé la documentación de MySQL
+* Cree y probé la tabla “Usuario” en borrador. Quedando lista para el script de la BD.
+* Clone de vuelta el repositorio ya que presentaba inconvenientes.
+* Cree la tarea en el repositorio de la tabla que me toco crear #TK50 con sus respectivas etiquetas.
+* Surgió una reunión fugaz para acomodar y actualizar las ramas donde participamos parte del equipo.
+* Elimine mi rama vieja del repo y actualizamos las nuevas.
+ 
+OBSERVACIONES:
+* Recibí ayuda del equipo en mis dudas.
+* Cree la tabla sin inconvenientes gracias a la ayuda recibida del equipo.
+* El equipo como siempre, organizándose a pesar de los inconvenientes.
+ 
+BLOQUEANTES:
+* Tuve un inconveniente doméstico que me retrasó en mis actividades.
+
+### Emi:
+
+
+
+
+TAREAS REALIZADAS:
+* descargue e instalé MySQL ya que no lo tenía instalado en esta computadora
+* recibí ayuda de una del equipo sobre algunos temas de MySQL que no tenía del todo claras, e investigué al respecto
+* creé la BBDD “myvet” para poder crear las tablas 
+* cree la tabla “categorias”
+* cree la tabla “medios_pago”
+* redacté y subí al repositorio las TK #48 y #49
+* tuvimos una reunión espontánea de 21:50hs a 23:20hs con algunxs miembros del equipo para terminar de despejar dudas sobre SQL y terminar tareas en conjunto
+
+### Flor:
+
+
+TAREAS REALIZADAS:
+* cree la tabla “Venta”
+* redacté y subí al repositorio la tk #51
+* tuvimos una reunión no programada con algunos miembros del equipo donde nos ayudamos y despejamos dudas sobre SQL.
+
+Observaciones:
+ * Recibí ayuda en la reunión para crear mi rama en Github y para la creación de la tabla en SQL.
+ * Compartí un drive con libros de Typescript, Javascript, Github, Angular, entre otros y una lista de links con recursos para practicar inglés.
+
+Bloqueantes:
+* No sabía por dónde empezar y tuve que pedir ayuda.
+
+### Santi:
+
+TAREAS REALIZADAS:
+* confeccioné código para el “.py” de la BDD, específicamente la clase “sucursales”.
+* lo ordené en 3 bloques: definición, creación y ejemplos de uso.
+* para la confección utilicé youtube, google imágenes y chat GTP.
+* una vez codificado lo comparé con los archivos del año anterior, el proyecto del 2022 lo cual me produjo dudas puntuales.
+* finalmente plantee las dudas en el canal de WSPP; éstas fueron si mi sección de código debía dividirse en 2 archivos y si el CRUD correspondía al archivo main.
+* además estuve atentos a diferentes consultas con respecto a la BDD
+
+OBSERVACIONES:
+* Ninguna
+
+BLOQUEANTES:
+* Ninguno
