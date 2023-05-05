@@ -514,3 +514,102 @@ OBSERVACIONES:
 
 BLOQUEANTES:
 * Ninguno
+
+
+## 02/05
+
+
+### Hernan:
+
+TAREAS REALIZADAS:
+
+* En el día 01/05 se llevo realizó un meet donde se planificó la siguiente etapa de trabajo y la división de tareas, que se implementaron el dia de hoy.
+* Cree el script de implementación de clases en python
+* Configure el proyecto myvet.app dejandolo listo para hacer push al repositorio para que puedan acceder al mismo el resto del scrum
+
+
+OBSERVACIONES:
+* Fue necesario revisar nuevamente el contenido teórico de angular y de python.
+
+BLOQUEANTES:
+* Ninguno
+
+### Aylen:
+
+TAREAS REALIZADAS:
+* Comencé a redactar las HU y las TK que me corresponden ([HU35] Y [HU45])
+* Vi algunos videos sobre Angular para entender mejor el funcionamiento de los componentes
+
+OBSERVACIONES:
+* Me reuní con Yani, Emi y Flor con la breve participación de Santi para hablar nuevamente sobre la reunión de ayer.
+* Elegí trabajar sobre el módulo del catálogo
+* Esta semana me voy a poner al día con el material así puedo crear aunque sea los componentes vacíos o harcodeados.
+
+BLOQUEANTES:
+* Tengo mucho material del ISPC atrasado.
+
+
+### Yani:
+
+TAREAS REALIZADAS:
+* no pude realizar mucho con respecto al proyecto porque no estaba la app de angular
+* realice reunión con miembros del equipo para explicarles la reunión del día anterior
+
+OBSERVACIONES:
+* deberíamos entender todos sobre angular
+
+BLOQUEANTES:
+* no tuve tiempo libre para sentarme a leer sobre angular
+
+
+### Noe:
+
+TAREAS REALIZADAS:
+* no pude realizar mucho con respecto al proyecto porque no estaba la app de angular
+* realice reunión con miembros del equipo para explicarles la reunión del día anterior
+
+OBSERVACIONES:
+* deberíamos entender todos sobre angular
+
+BLOQUEANTES:
+* no tuve tiempo libre para sentarme a leer sobre angular
+
+### Emi:
+
+TAREAS REALIZADAS:
+* Estudié Angular
+* Avancé con los contenidos en ISPC
+* Tuvimos una reunión espontánea con algunxs compañerxs para rever tareas pendientes, y el cómo y cuándo hacerlas
+
+OBSERVACIONES:
+* nuestra compañera Yanina fue quién nos explicó sobre lo que charlaron en la reunión del día de ayer (a la cual no pude asistir porque estaba enferma)
+
+BLOQUEANTES:
+* Ninguno
+
+###Flor:
+
+TAREAS REALIZADAS:
+* Tuvimos un meet con el grupo para hablar de los módulos, historias de usuarios y tareas a realizar.
+
+OBSERVACIONES:
+* Ninguna
+
+BLOQUEANTES:
+* Ninguno
+
+### Santi:
+
+TAREAS REALIZADAS:
+* repasé angular con respecto a algunos módulos
+*participé en meet rutinaria
+
+OBSERVACIONES:
+* Ninguna
+
+BLOQUEANTES:
+* Ninguno
+
+
+
+## 03/05
