@@ -587,7 +587,7 @@ OBSERVACIONES:
 BLOQUEANTES:
 * Ninguno
 
-###Flor:
+### Flor:
 
 TAREAS REALIZADAS:
 * Tuvimos un meet con el grupo para hablar de los módulos, historias de usuarios y tareas a realizar.
@@ -613,3 +613,4 @@ BLOQUEANTES:
 
 
 ## 03/05
+
