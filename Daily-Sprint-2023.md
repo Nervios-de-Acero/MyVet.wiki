@@ -324,3 +324,102 @@ OBSERVACIONES:
 
 BLOQUEANTES:
 * Ninguno
+
+## 27/04
+
+### Hernan:
+
+TAREAS REALIZADAS:
+
+
+* Se organizaron las actividades para el fin de semana largo, dejando como pendiente la propuesta de ideas para la distribución de los módulos del proyecto.
+
+OBSERVACIONES:
+
+
+* Se necesita repasar angular y python para la implementacion de las clases del diagrama de clases.
+
+BLOQUEANTES:
+* Ninguno
+
+
+
+### Aylen:
+
+
+
+TAREAS REALIZADAS:
+* Vi algunos videos de Angular por la mañana
+
+OBSERVACIONES:
+* Nada relevante hoy por mi parte.
+* Me gustaría que el SM/TL dejara de aceptar coima de otros compañeros.
+
+BLOQUEANTES:
+* No puedo prestar mucha atención al grupo hoy porque tengo muchas tareas urgentes para el trabajo.
+
+
+
+
+Yani:
+
+
+TAREAS REALIZADAS:
+* busque material de angular y lo pase al grupo para que lo vean
+* sugeri reuniones específicas para repasar el material de typescript, angular y python
+* lectura de material de Typescript y visualización de un video pasado por un miembro del equipo dev
+
+OBSERVACIONES:
+* un miembro salió del grupo de forma inesperada
+
+BLOQUEANTES:
+* no me alcanza el tiempo
+
+### Noe:
+
+TAREAS REALIZADAS:
+* Mire videos de typescript.
+
+OBSERVACIONES:
+* No pude avanzar mucho.
+
+BLOQUEANTES:
+* Falta de tiempo por trabajo, estudio y vida en general.
+
+### Emi:
+
+
+
+TAREAS REALIZADAS:
+* Estudié Typescript
+* Avancé con los contenidos en ISPC
+
+OBSERVACIONES:
+* el equipo compartió material de estudio interesante
+
+BLOQUEANTES:
+* Ninguno
+
+
+### Flor:
+
+
+
+TAREAS REALIZADAS:
+* Estudié Typescript
+
+OBSERVACIONES:
+* Ninguna
+BLOQUEANTES:
+* Ninguno
+
+
+### Santi:
+TAREAS REALIZADAS:
+* sin actividad
+
+OBSERVACIONES:
+* Ninguna
+
+BLOQUEANTES:
+* Ninguno
