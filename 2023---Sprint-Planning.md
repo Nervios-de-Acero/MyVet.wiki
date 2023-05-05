@@ -16,12 +16,12 @@ Además se realizaron las siguientes tareas:
 
 ### :date: 24/04/2023
 
-SPRINT PLANNING
-Se realizó una reunion de todo el equipo en la cual:
+
+Se realizó una reunión de todo el equipo para despejar dudas y realizar la organización inicial del sprint y la división de tareas, en la cual:
 * terminamos de instalar las herramientas de trabajo entre todos
 * repasamos las rúbricas del sprint 1
-* se creó el milestone del Sprint 1
-* dividimos tareas de creacion de scripts con python.
+* se creó el milestone del sprint 1
+* dividimos tareas de creación de scripts con Python.
 * dejamos en el foro una pregunta con respecto a la rúbrica de Python
 * Se dejó hecha una historia de usuario para que cada miembro cargue una task relacionada al script que le toca hacer.
 
