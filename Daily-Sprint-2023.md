@@ -53,3 +53,13 @@ El Sprint 0 se trabajo de forma conjunta en diferentes reuniones.
 * A pedido de un miembro del equipo se le revisó la HU redactada para ver si estaba bien redactada
 * Se terminó el diagrama de clases
 * Se repasó que esté todo terminado y subido al repositorio para dar por finalizado el Sprint 0.
+
+
+# Sprint 01
+El Sprint 01 se trabajo de forma conjunta en diferentes reuniones.
+
+
+## 25/04
+
+### Hernan
+
