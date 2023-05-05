@@ -56,8 +56,8 @@ El Sprint 0 se trabajo de forma conjunta en diferentes reuniones.
 
 
 # Sprint 01
-El Sprint 01 se trabajo de forma conjunta en diferentes reuniones.
-
+El Sprint 01 se trabajo de forma conjunta en diferentes reuniones y mayoritariamente de manera individual.
+Este es el registro de trabajo diario de cada integrante.
 
 ## 25/04
 
