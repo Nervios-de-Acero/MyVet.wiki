@@ -372,7 +372,7 @@ BLOQUEANTES:
 
 
 
-Yani:
+### Yani:
 
 
 TAREAS REALIZADAS:
@@ -700,7 +700,7 @@ BLOQUEANTES:
 * Ninguno 
 
 
-Yani:
+### Yani:
 
 TAREAS REALIZADAS:
 * vi la clase del ispc para poder entender más de angular
