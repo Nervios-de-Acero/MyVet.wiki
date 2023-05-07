@@ -225,7 +225,7 @@ BLOQUEANTES:
 * Necesito estudiar más el material de Angular y TypeScript para empezar a trabajar.
 * No pude ir a clase o asistir al meet de hoy porque tuve que ir a hacerme estudios.
 
-###Uriel:
+### Uriel:
 
 TAREAS REALIZADAS_
 * Eliminé la rama que utilicé el año pasado y creé una nueva.
@@ -359,6 +359,17 @@ BLOQUEANTES:
 * No puedo prestar mucha atención al grupo hoy porque tengo muchas tareas urgentes para el trabajo.
 
 
+### Uriel:
+
+TAREAS REALIZADAS:
+* Leí un poco sobre Angular
+
+OBSERVACIONES:
+* Ninguna
+ 
+BLOQUEANTES:
+* Estuve ocupado con cosas de la facultad.
+
 
 
 Yani:
@@ -449,6 +460,18 @@ OBSERVACIONES:
 
 BLOQUEANTES:
 * No pude asistir a la meet del día de ayer y estuve con mucho trabajo estos días por lo que no pude ver nada de angular tampoco.
+
+### Uriel:
+
+TAREAS REALIZADAS:
+* Avancé con la teoría brindada por el ispc
+
+OBSERVACIONES:
+* Ninguna
+ 
+BLOQUEANTES:
+* Ninguno 
+
 
 ### Yani:
 
@@ -547,6 +570,18 @@ OBSERVACIONES:
 
 BLOQUEANTES:
 * Tengo mucho material del ISPC atrasado.
+
+
+### Uriel:
+
+TAREAS REALIZADAS:
+* No pude avanzar con las tareas
+
+OBSERVACIONES:
+* Ninguna
+ 
+BLOQUEANTES:
+* Falta de tiempo
 
 
 ### Yani:
@@ -648,19 +683,6 @@ BLOQUEANTES:
 * Mi componente tiene un error de compilación porque no tiene las imágenes, tengo que hacer otro pull a Develop para traerlas.
 
 
-Yani:
-
-TAREAS REALIZADAS:
-* vi la clase del ispc para poder entender más de angular
-* realice meet grupal con algunos miembros
-* cree componentes en angular para el proyecto
-
-OBSERVACIONES:
-* ayude a compañeros en el meet para la creación del componente y luego a subirlo al repositorio
-
-BLOQUEANTES:
-* sigo sin mucho tiempo libre para poder sentarme a leer
-
 ### Uriel:
 
 
@@ -676,6 +698,22 @@ OBSERVACIONES:
  
 BLOQUEANTES:
 * Ninguno 
+
+
+Yani:
+
+TAREAS REALIZADAS:
+* vi la clase del ispc para poder entender más de angular
+* realice meet grupal con algunos miembros
+* cree componentes en angular para el proyecto
+
+OBSERVACIONES:
+* ayude a compañeros en el meet para la creación del componente y luego a subirlo al repositorio
+
+BLOQUEANTES:
+* sigo sin mucho tiempo libre para poder sentarme a leer
+
+
 
 
 ### Noe:
