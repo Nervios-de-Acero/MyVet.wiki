@@ -614,3 +614,320 @@ BLOQUEANTES:
 
 ## 03/05
 
+
+### Hernan:
+
+
+TAREAS REALIZADAS:
+
+* Subi al repositorio el proyecto myvet.app y el script de las clases en python
+* Se comunicó al equipo que ya estaba disponible todo lo necesario para continuar con la creación de módulos en base a la división de tareas realizada el 02/05
+
+OBSERVACIONES:
+* Ninguna
+
+BLOQUEANTES:
+* Ninguno
+
+
+### Aylen: 
+
+TAREAS REALIZADAS:
+* Descargué el proyecto Angular en mi repositorio local y le instalé las dependencias.
+* Continué mirando videos del curso de Angular que estoy siguiendo.
+* Creé el componente Servicios.
+
+OBSERVACIONES:
+* Eliminé el contenido de app.component.html y creé los módulos Pages y Shared, hice un PR para merguear a Develop así los demás podían seguir (#196) 
+* Le pedí a Uriel que revisara los cambios.
+* Me reuní con los compas en un meet para hacer juntos la instalación de dependencias del proyecto y crear los módulos.
+* Todavía tengo que hacer las HU y las task que me corresponden.
+
+BLOQUEANTES:
+* Todavía no tengo muy afianzados los conceptos como para entender al 100% lo que estoy haciendo.
+* Mi componente tiene un error de compilación porque no tiene las imágenes, tengo que hacer otro pull a Develop para traerlas.
+
+
+Yani:
+
+TAREAS REALIZADAS:
+* vi la clase del ispc para poder entender más de angular
+* realice meet grupal con algunos miembros
+* cree componentes en angular para el proyecto
+
+OBSERVACIONES:
+* ayude a compañeros en el meet para la creación del componente y luego a subirlo al repositorio
+
+BLOQUEANTES:
+* sigo sin mucho tiempo libre para poder sentarme a leer
+
+### Uriel:
+
+
+
+TAREAS REALIZADAS:
+* Me sumé al meet grupal
+* Creé el componente Tienda
+* Actualicé los cambios en el repositorio remoto
+
+OBSERVACIONES:
+* Ninguna
+
+ 
+BLOQUEANTES:
+* Ninguno 
+
+
+### Noe:
+
+TAREAS REALIZADAS:
+* Mire videos de angular.
+* Nos reunimos con el grupo.
+* Agregue componentes de Contacto.
+
+OBSERVACIONES:
+* Recibí ayuda de mis compañeros.
+
+BLOQUEANTES:
+* No comprender demasiado.
+* No pude  avanzar demasiado.
+
+### Emi:
+TAREAS REALIZADAS:
+* Asistí a la clase de Programación
+* Cree el componente “Inicio” en Angular
+* Nos reunimos con algunxs compañerxs para avanzar en el proyecto y despejar dudas
+
+OBSERVACIONES:
+* La reunión duró de 20.30 a 23.40, Yani fue quién la moderó y con Aylen nos ayudaron a crear los componentes y subirlos
+* Aprobé un pull request
+* Chequeamos una paleta de colores nueva para el ecommerce
+
+BLOQUEANTES:
+* Tuvimos que esperar a que un compa suba la aplicación con la que teníamos que trabajar para poder avanzar
+
+
+### Flor: 
+
+
+### Santi: 
+
+TAREAS REALIZADAS:
+* participé de la clase de angular donde se repasó módulos y componentes
+
+OBSERVACIONES:
+* Ninguna
+
+BLOQUEANTES:
+* Ninguno
+
+## 04/05
+
+### Hernan:
+
+TAREAS REALIZADAS:
+* Realizamos un meet en el cual mis compañeros me explicaron de mejor manera el ruteo en angular.
+* Revise el html y css del componente navbar.
+* Subi al repositorio los reportes dailys de los compañeros.
+
+OBSERVACIONES:
+* Faltan algunas dailys
+
+BLOQUEANTES:
+* Ninguno
+
+
+### Aylen:
+
+
+TAREAS REALIZADAS:
+* Cree la  [HU45] - Visualizar el catálogo de productos
+
+OBSERVACIONES:
+* Hice una PR  a Develop (#206) y le pedí a Hernan y Yani que hicieran la review
+* Aprobaron la review e hice el merge
+* Resolvimos el problema del ruteo en la meet
+
+BLOQUEANTES:
+* No tuve ningún bloqueante
+
+### Uriel:
+
+TAREAS REALIZADAS:
+* Leí teoría de Angular
+* Busqué videos sobre los temas propuestos por el ispc
+* Realicé la tarea de inglés
+
+OBSERVACIONES:
+* Ninguna
+ 
+BLOQUEANTES:
+* Ninguno
+
+### Yani:
+
+TAREAS REALIZADAS:
+* mire un video de angular de ruteo y leí el material del ispc
+* cree el componente navbar y empecé a meter mano al ruteo de la app
+* explique el ruteo a los miembros del equipo que estaban en el meet
+* se eligieron colores para renovar la app
+
+OBSERVACIONES:
+* buen trabajo en equipo para resolver los problemas
+
+BLOQUEANTES:
+* el tiempo
+
+### Noe:
+
+TAREAS REALIZADAS:
+* Reunión con el equipo para la creación de los componentes.
+* Se creó el componente navbar y se vio el rooteo y problemas que se presentaron.
+* Selección de posibles colores para la paleta del pet shop.
+* Creación de mi tarea de crear el componente Footer .
+
+OBSERVACIONES:
+* Avance con ayuda de mis compañeros en la reunión, ya que en el día no pude avanzar.
+
+BLOQUEANTES:
+* Falta de tiempo .
+
+### Emi:
+
+TAREAS REALIZADAS:
+* Estudié Angular y avancé con los contenidos en la plataforma
+
+OBSERVACIONES:
+* Se eligió una paleta de colores nueva para el ecommerce
+
+BLOQUEANTES:
+* Tuve mucho trabajo ;(
+
+### Flor:
+
+
+
+
+### Santi:
+
+TAREAS REALIZADAS:
+
+* Participé del meet grupal donde realizamos correcciones en el ruteo.
+* Creé la HU46 de información y promociones bancarias.
+
+OBSERVACIONES:
+* Ninguna
+
+BLOQUEANTES:
+* Ninguno
+
+## 05/03
+
+### Hernan:
+
+TAREAS REALIZADAS:
+
+* Comence la modificacion del navbar que se va a utilizar en la pagina petshop
+* Revise el material teorico de ruteo en angular
+
+OBSERVACIONES:
+* Tuve que repasar CSS
+
+BLOQUEANTES:
+* Ninguno
+
+### Aylen:
+
+TAREAS REALIZADAS:
+* Nos reunimos en una meet con los compañeros para crear entre todos los componentes paso a paso.
+
+OBSERVACIONES:
+* Aprobé el PR de Emi.
+* Uriel prendió la cámara.
+* Emi armó un banner precioso para usar en el componente banner. 😻
+
+BLOQUEANTES:
+* Me quiero echar, llegó la fiesta de la piñata interna (o algo así sugirió chatGPT)
+
+
+### Uriel:
+
+TAREAS REALIZADAS:
+* Actualicé el repositorio local con los nuevos cambios
+* Creé el componente Categorias
+* Subí los nuevos cambios al repositorio remoto
+
+OBSERVACIONES:
+* Ninguna
+
+ 
+BLOQUEANTES:
+*Ninguno 
+
+### Yani:
+
+TAREAS REALIZADAS:
+* ayude a un miembro del equipo a ver si habia creado bien el componente footer, vimos como lo acomodo, ruteo, ayude a que lo suba al repositorio
+* ayude a otro miembro del equipo a crear el módulo ecommerce
+* realizamos reunión con algunos miembros del equipo para ver la creación de los componentes y ruteo
+	
+OBSERVACIONES:
+* solucionamos el pull request mergeado al main con un revert
+
+BLOQUEANTES:
+* tengo sueño y quiero que termine todo  
+
+
+### Noe:
+
+TAREAS REALIZADAS:
+* Cree el componente footer en la carpeta shared.
+* Intente acomodar un footer que quedaba descolocado, fue una tarea SIN éxito.
+* Subí los cambios a la rama Develop de la creación del componente “Footer”.
+* Cerré la tarea de crear el componente Footer del repositorio .
+
+OBSERVACIONES:
+* Me surgieron dudas, consulté.
+* No quería hacer macana.
+* Avance con ayuda de una de  mis compañeras.
+
+BLOQUEANTES:
+* Ninguno
+
+
+### Emi:
+
+TAREAS REALIZADAS:
+* Realicé en angular el módulo ecommerce
+* Realicé el componente Header
+* Subí los cambios al repo
+* Edité un banner para que Flor suba en su componente
+* Cree las TK para la creación del módulo y el componente
+
+OBSERVACIONES:
+* Yani nos ayudó nuevamente a avanzar con el proyecto
+
+BLOQUEANTES:
+* Cometí un error en un commit, y Yani que debía aprobarme el request tampoco lo vió xd Por suerte no fue grave y lo resolvimos bastante rápido
+* Tuve mucho trabajo y tengo mucho sueño
+
+
+### Flor:
+
+### Santi:
+
+TAREAS REALIZADAS:
+* repasé angular con respecto a algunos módulos y contenedores
+* actualicé mi rama personal
+* completé las TK con respecto a la HU46
+* ejecuté el servidor
+* cree el módulo promociones bancarias
+
+OBSERVACIONES:
+* Ninguna
+
+BLOQUEANTES:
+* Ninguno
+
+
+
