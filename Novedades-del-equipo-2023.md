@@ -2,4 +2,4 @@
 * Se incorporo un miembro nuevo al equipo Santiago PEIRONI
 * Seguimos trabajando en el proyecto arrancado el año pasado
 * Abandono el proyecto un miembro del equipo Paula Virginia LEYES en el sprint 1
-* Rotamos de Scrum Master por sprint
+* Rotamos de Scrum Master por sprint: Sprint 0 Yanina Unrein, Sprint 1 Hernán Torres, Sprint 2 Aylen Gil
