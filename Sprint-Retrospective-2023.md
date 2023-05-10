@@ -7,3 +7,17 @@ En mitad de Sprint la moral del equipo decayó, cada miembro se encontraba ocupa
 También se noto que miembros del equipo tienen dudas respecto al tema que estamos trabajando y se las guardan.
 No hubo comunicación entre los miembros del equipo en cuanto a la funcionalidad de los componentes que componen el Ecommerce y cuando se realizaron algunas HU no concordaban en los pasos del usuario
 Otra cosa en la que falló el equipo fue dejar para último momento la realización de las tareas.
+
+# Sprint 1
+
+* Mejoró mucho la gestión del tiempo, aunque quedaron cosas para el último.
+* Se perdió tiempo de trabajo porque teníamos que aprender los conceptos de Angular primero.
+* Mejoró mucho la participación diaria y en las reuniones.
+* Implementar las dailys a manera de informe tuvo un impacto positivo para ayudar a tomar conciencia de lo que realmente se estuvo haciendo en el día y cómo gestionó el tiempo. También sirvió para identificar mejor los problemas que nos impedían seguir.
+* Respecto a las pautas de trabajo, en los últimos sprints se insistió más en que se comunicaran las dudas lo antes posible para evitar futuros bloqueantes y atrasar al equipo.
+* La restricción de los merges en Github fue muy efectivo, nos ayudó a acostumbrarnos a leer y revisar el código del otro y evitó que se mergearan errores sin que lo supiéramos.
+* Propuestas: 
+  * Intentar realizar la puesta en escena de lo funcional lo antes posible para corregirlo después.
+  * Dedicarle un tiempo a repasar lo teórico antes de poder pasar a lo práctico.
+  * Realizar diagramas o apuntes para documentar el progreso.
+  * Si la tarea no es muy urgente, ir rotando al revisor de las PR, o que se los asigne a todos y se dejen comentarios.
