@@ -968,4 +968,982 @@ BLOQUEANTES:
 * Ninguno
 
 
+# Sprint 2
+## 09/05/23
+<details><summary>Aylen</summary>
+<p>
 
+TAREAS REALIZADAS:
+* Organicé la reunión de sprint planning para el sprint 2.
+* Pasé las notas de la reunión en limpio y las subí a la Wiki.
+* Tengo que estudiar y/o repasar los siguientes temas: Api Rest, Data binding, HttpClient, Programación reactiva, npm json-server, MVC
+
+OBSERVACIONES:
+* Decidimos dividirnos en 2 grupos para trabajar en este sprint. 
+* Formo parte del equipo de Frontend.
+
+BLOQUEANTES:
+* No termino de comprender desde dónde se tienen que implementar las llamadas a la API.
+</p>
+</details>
+
+<details><summary>Flor</summary>
+<p>
+
+Tareas realizadas en el día:
+* Asistí a un meet donde se definió el sprint planning.
+* Realizamos una división de equipos en la que elegí Frontend, me tocó estudiar Api Rest, Data binding, HttpClient.
+
+Observaciones:
+* Es bastante material por lo que me pareció excelente el haber dividido los temas a estudiar en base a Backend y Frontend.
+
+Bloqueantes:
+* Tengo que estudiar todo desde cero.
+
+</p>
+</details>
+
+<details><summary>Emi</summary>
+<p>
+
+Tareas realizadas en el día:
+* Realizamos una reunión para fijar el sprint planning
+* Convenimos que lo mejor para avanzar en este sprint era dividir al grupo en dos, por un lado Backend y Frontend por el otro, yo elegí Front.
+
+Observaciones:
+* Estuve bastante activa en la toma de decisiones grupal
+* Tengo que estudiar Api Rest, Data binding, HttpClient, aparte de Programación reactiva, npm json-server y MVC
+
+Bloqueantes:
+* No tengo conocimiento sobre casi nada de lo que nos toca realizar en este sprint
+
+</p>
+</details>
+
+<details><summary>Hernan</summary>
+<p>
+
+TAREAS REALIZADAS:
+* Se me asignó al equipo de backend, con lo cual estoy conforme.
+* Revise las rúbricas del Sprint 02 para determinar en que necesito poner el foco.
+
+OBSERVACIONES:
+* Tengo que revisar el material de JSON, python y backend. 
+
+BLOQUEANTES:
+* Hoy no dispuse de mucho tiempo. 
+
+</p>
+</details>
+
+<details><summary>Santi</summary>
+<p>
+
+Tareas realizadas:
+* Participé del sprint planning
+
+Observaciones:
+* Elegí grupo de backend para estudiar hasta el viernes 13
+
+Bloqueantes:
+* No tuve bloqueantes
+</p>
+</details>
+
+<details><summary>Uriel</summary>
+<p>
+
+Tareas realizadas en el día:
+* Me sumé al meet en el que se habló sobre el próximo sprint
+
+Observaciones:
+* Quedé en el grupo de Backend
+ 
+Bloqueantes:
+* Falta de tiempo
+
+</p>
+</details>
+
+<details><summary>Yani</summary>
+<p>
+
+Tareas a realizar:
+* realizamos una reunión para fijar el sprint planning
+* en la división de equipos elegí Backend, tengo que estudiar sobre Django
+
+Observaciones:
+* me toca estudiar Python y Django
+
+Bloqueantes:
+* no se nada sobre Django, por ende tengo que empezar de cero
+
+</p>
+</details>
+
+## 10/05/23
+<details><summary>Aylen</summary>
+<p>
+
+TAREAS REALIZADAS:
+* Asistí a clase.
+* Revisé los temas a estudiar y pasé material al grupo de Frontend.
+
+OBSERVACIONES:
+* Me gustaría revisar bien las tareas para realizar lo antes posible.
+* Decidimos crear grupos de Whatsapp por subgrupo para pasar material y charlar de nuestras tareas.
+
+BLOQUEANTES:
+* No puedo dedicarle tiempo al proyecto hoy, tengo una tarea muy urgente para el trabajo.
+* Tengo dudas sobre lo que tiene que ser el resultado final del sprint, sigo teniendo dudas con la parte de API Rest y cómo hay que interactuar con el backend.
+* No pude prestarle atención a la clase hoy.
+
+</p>
+</details>
+
+<details><summary>Flor</summary>
+<p>
+
+Tareas realizadas en el día:
+* Asistí a la clase del ISPC
+* Miré videos sobre Angular (Property Binding, Event Binding y Two Way Binding)
+
+Observaciones:
+* Hay mucho por aprender pero es interesante.
+
+Bloqueantes:
+* Falta de tiempo
+* Desconocimiento del tema
+
+</p>
+</details>
+
+<details><summary>Emi</summary>
+<p>
+
+Tareas realizadas en el día:
+* Avancé algo con el material del ISPC
+
+Observaciones:
+* Mi grupo de Front compartió mucho material para que estudiemos
+
+Bloqueantes:
+* Fue un día agobiante en el trabajo y no pude leer el material ni ver los vídeos que compartieron mis compañeras
+
+</p>
+</details>
+
+<details><summary>Hernan</summary>
+<p>
+
+TAREAS REALIZADAS:
+* Asistí a clases.
+* Leí el material del ISPC brevemente acerca de JSON.
+
+OBSERVACIONES:
+* Es mucho material el que debo revisar.
+
+BLOQUEANTES:
+* Ninguno.
+
+</p>
+</details>
+
+<details><summary>Santi</summary>
+<p>
+
+TAREAS REALIZADAS:
+* concurrí a la clase sincrónica de programación
+* Estudié introducción a Django
+* Chequee el entorno para Django: npm y pyton, pero abandoné en el proceso.
+
+OBSERVACIONES:
+* Encontré este posteo de Mozilla que tomaré de base para el estudio de Django: https://developer.mozilla.org/es/docs/Learn/Server-side/Django/Introduction
+
+BLOQUEANTES:
+* Necesito dedicar más tiempo, por lo que organizaré mi día para disponer el espacio
+
+</p>
+</details>
+
+<details><summary>Uriel</summary>
+<p>
+
+Tareas realizadas en el día:
+* Actualicé mi versión vieja de django por una actual
+* Volví a leer la teoría sobre django
+
+Observaciones:
+* No tengo observaciones
+
+Bloqueantes:
+* Falta de tiempo
+
+</p>
+</details>
+
+<details><summary>Yani</summary>
+<p>
+
+Tareas a realizar:
+* cree el grupo de whatsapp para los de Backend
+* busque info de Django y la compartí en el grupo
+* vi la clase del ispc pero no entendi mucho porque no le preste la atención necesaria
+
+Observaciones:
+* todavia no suben material por lo que tengo que buscar por afuera
+
+Bloqueantes:
+* no tuve tiempo de leer ni mirar ningún material
+
+</p>
+</details>
+
+## 11/05/23
+<details><summary>Aylen</summary>
+<p>
+
+TAREAS REALIZADAS:
+* Leí material sobre MVC
+
+OBSERVACIONES:
+* Nada relevante hoy.
+
+BLOQUEANTES:
+* Tuve una tarea muy importante que me consumió todo el día.  
+
+</p>
+</details>
+
+<details><summary>Flor</summary>
+<p>
+
+Tareas realizadas en el día:
+* Repasé Angular.
+
+Observaciones:
+* Nada que mencionar.
+
+Bloqueantes:
+* El trabajo me dejó mentalmente agotada.
+
+</p>
+</details>
+
+<details><summary>Emi</summary>
+<p>
+
+Tareas realizadas en el día:
+* Ninguna
+
+Observaciones:
+* Se compartió material para que estudiemos
+
+Bloqueantes:
+* Estoy en medio de una mudanza así que tuve que dedicarle mucho tiempo, a su vez esta semana es la última en el proyecto que estoy trabajando por lo que me están exigiendo demasiado. Llegué a casa tarde después de hacer la mudanza, para las 22.30 ya estaba durmiendo (no cené ;( )
+
+
+</p>
+</details>
+
+<details><summary>Hernan</summary>
+<p>
+
+TAREAS REALIZADAS:
+* Instale Django y comencé a ver material del mismo.
+* Cree entornos virtuales para practicar.
+* Lei material de Python.
+
+
+OBSERVACIONES:
+* Tengo que organizar los tiempos para aprender Django.
+
+BLOQUEANTES:
+* Mucho trabajo y obligaciones me dejan sin tiempo para estudiar.
+
+</p>
+</details>
+
+<details><summary>Santi</summary>
+<p>
+
+TAREAS REALIZADAS:
+* instalé Django a través de “pip install Django”
+* leí los siguientes tomos: 
+    * Django web framework (Python)
+    * Framework Web Django (Python)
+    * Introducción a Django
+    * Puesta en marcha de un entorno de desarrollo Django
+    * Tutorial Django: El Sitio Web de La Biblioteca Local
+* corregí el html del componente “promocionesbancarias” y le agregué un poco más de estilo dentro del body.
+
+OBSERVACIONES:
+* No tengo observaciones
+
+BLOQUEANTES:
+* tuve varios inconvenientes con la Puesta en marcha de un entorno de desarrollo Django, posiblemente se debió a que trabajé con diferentes discos y ello ocasionó irregularidades en los directorios. Al no poder solucionarlo decidí hacer todo en el C:
+
+</p>
+</details>
+
+<details><summary>Uriel</summary>
+<p>
+
+Tareas realizadas en el día:
+* Repasé sobre POO en python
+
+Observaciones:
+* No tengo observaciones
+
+Bloqueantes:
+* Falta de tiempo
+
+</p>
+</details>
+
+<details><summary>Yani</summary>
+<p>
+
+Tareas a realizar:
+* instale Django sin problemas
+* lei un poco de material de python de la otra universidad y de Django
+
+Observaciones:
+* no tengo observaciones
+
+Bloqueantes:
+* el poco tiempo
+
+</p>
+</details>
+
+## 12/05/23
+<details><summary>Aylen</summary>
+<p>
+
+TAREAS REALIZADAS:
+* Vi algunos videos sobre data binding
+
+OBSERVACIONES:
+* Ayudé a Emi con una tarea de SQL
+
+BLOQUEANTES:
+* Backbone me tiene preocupada.
+
+
+</p>
+</details>
+
+<details><summary>Flor</summary>
+<p>
+
+Tareas realizadas en el día:
+* Vi videos de Angular.
+
+Observaciones:
+* Nada que mencionar.
+
+Bloqueantes:
+* Poco tiempo.
+
+</p>
+</details>
+
+<details><summary>Emi</summary>
+<p>
+
+Tareas realizadas en el día:
+* Estudié SQL
+
+Observaciones:
+* Obtuve ayuda de la scrum Aylen :heart:
+
+Bloqueantes:
+* Estuve la mayor parte del día con unos archivos que tenía que enviar para un trabajo
+
+</p>
+</details>
+
+<details><summary>Hernan</summary>
+<p>
+
+TAREAS REALIZADAS:
+* Revise material de django
+
+OBSERVACIONES::
+* Hay mucho material para leer. Debo releer material de MVC
+
+BLOQUEANTES:
+* No dispongo de tiempo.
+
+</p>
+</details>
+
+<details><summary>Santi</summary>
+<p>
+
+TAREAS REALIZADAS:
+* Commitié: “aguregué css para sacar <inline> del html”
+
+OBSERVACIONES:
+* Corregir "Esto es css inline, no es buena práctica por así decirlo porque queda muy cargado el html". Sugerencia Aylen y Yani. 
+
+BLOQUEANTES:
+* rebotado (tuve varios inconvenientes con la Puesta en marcha de un entorno de desarrollo Django, posiblemente se debió a que trabajé con diferentes discos y ello ocasionó irregularidades en los directorios. Al no poder solucionarlo decidí hacer todo en el C:)
+
+</p>
+</details>
+
+<details><summary>Uriel</summary>
+<p>
+
+Tareas realizadas en el día:
+* No hice mucho
+
+Observaciones:
+* No tengo observaciones
+
+Bloqueantes:
+* Falta de tiempo
+
+</p>
+</details>
+
+<details><summary>Yani</summary>
+<p>
+
+Tareas realizadas en el día:
+* no hice nada relacionado con el proyecto
+
+Observaciones:
+* no tengo observaciones
+
+Bloqueantes:
+* me administre para la mierda el tiempo
+
+</p>
+</details>
+
+## 15/05/23
+<details><summary>Aylen</summary>
+<p>
+
+TAREAS REALIZADAS:
+* Me reuní con el grupo para repasar y repartir las tareas para el sprint.
+* Reporté mis avances generales de la semana.
+
+OBSERVACIONES:
+* Se cambió de subgrupo a algunos integrantes. Yani pasa a frontend pero queda de apoyo para backend. Santi pasa a frontend.
+* Se me asignaron las tareas 6 y 9 de frontend.
+* Una compañera nos avisó que no iba a continuar en la carrera y abandonó el grupo. 
+
+BLOQUEANTES:
+* Necesito estudiar bien los contenidos. 
+* Necesito tiempo.
+
+</p>
+</details>
+
+<details><summary>Flor</summary>
+<p>
+
+Tareas realizadas en el día:
+* Estudié un poco de MVC.
+* Tuvimos un meet con el equipo para repasar y repartir tareas.
+* Hablamos sobre lo que estudiamos.
+
+Observaciones:
+* Se me asignaron las tareas de crear componentes de tarjeta (HU34) y Lista de deseos (HU33).
+
+Bloqueantes:
+* Falta de conocimiento
+
+</p>
+</details>
+
+<details><summary>Emi</summary>
+<p>
+
+Tareas realizadas en el día:
+* Tuvimos una meet grupal para terminar de definir las tareas del sprint y repartirlas, las tareas que seleccioné son la 1 y la 2 del siguiente archivo: Sprint 2 Notas Reunión
+
+Observaciones:
+* Una de nuestras compañeras se bajó del grupo
+
+Bloqueantes:
+* No pude estudiar nada en toda la semana asique estoy un poco complicada
+
+</p>
+</details>
+
+<details><summary>Hernan</summary>
+<p>
+
+TAREAS REALIZADAS:
+* Participé en el meet grupal en el que se dividieron las tareas.
+* Dimos un reporte de lo realizado hasta el momento.
+* Elegí las tareas 14 y 15 de backend.
+
+
+OBSERVACIONES:
+* Tengo que leer el material necesario para llevar adelante mis tasks. (Django, MVC, Json)
+
+BLOQUEANTES:
+* Ninguno.
+
+
+</p>
+</details>
+
+<details><summary>Santi</summary>
+<p>
+
+TAREAS REALIZADAS:
+* logré: crear proyecto y aplicación, registré  en el catalog, gracias a que practiqué Django con: https://developer.mozilla.org/es/docs/Learn/Server-side/Django/skeleton_website
+* commité cambios en el componente “promociones bancarias”, refaccionádolo en  3 botones "Promociones bancarias",  "Retiro gratis en cualquiera de nuestras sucursales" y "Envío en el día en CABA y GBA"
+* estudié e inicié mapeado de URL en Django, utilizando https://developer.mozilla.org/es/docs/Learn/Server-side/Django/skeleton_website#conectar_el_mapeador_url
+
+
+OBSERVACIONES:
+*seguir con: https://developer.mozilla.org/es/docs/Learn/Server-side/Django/skeleton_website
+los inconvenientes anteriores en el directorio en realidad fueron ocasionados por problemas en “variables de entorno” por lo cual lo solucioné agregando el ejecutable de python manualmente.
+* se utilizó flexbox css para alinear los elementos: display: flex; align-items: center; y flex-direction: row;
+
+BLOQUEANTES:
+* No tuve bloqueantes
+
+</p>
+</details>
+
+<details><summary>Uriel</summary>
+<p>
+
+Tareas realizadas en el día:
+* Me sumé al meet grupal para planear el próximo sprint
+* Elegí la tarea de backend número 11 y 12
+
+Observaciones:
+* Me sumé al grupo de backend
+
+Bloqueantes:
+* Falta de tiempo
+
+</p>
+</details>
+
+<details><summary>Yani</summary>
+<p>
+
+Tareas realizadas en el día:
+* vi un video de Django entre el domingo 14 y hoy
+* cree un proyecto con Django
+* arranque una guia de Django para compartir con el grupo
+* Participe del meet grupal, revisamos las tareas del sprint
+* reporte mis avances
+* cree mis tareas en el repositorio de github
+
+Observaciones:
+* hice una guia para compartir con el grupo
+* abandono una compañera del grupo la carrera, Noelia Rivas Aguirre
+* Se cambió de subgrupo a algunos integrantes. Pase a frontend pero quedó de apoyo para backend. Santi pasa a frontend.
+* me tocó la tarea 10 de Backend y las tareas compartidas con frontend 12 (solo frontend ya que Uriel hace Backend) y 13 frontend y backend
+
+Bloqueantes:
+* no me alcanza el tiempo del sprint y la velocidad que pide el ISPC para aprender todo
+* tengo que repasar bien todo
+
+</p>
+</details>
+
+## 16/05/23
+<details><summary>Aylen</summary>
+<p>
+
+TAREAS REALIZADAS:
+* Me reuní con algunos miembros del equipo para redactar juntos nuestras tareas y despejar dudas. 
+* Creé las #TK71 y #TK72. 
+* Voté por los logos que más me gustaron de los que había disponibles.
+
+
+OBSERVACIONES:
+* Se decidió que las validaciones de los formularios se hicieran tanto desde frontend como de backend (aunque ahora sólo se implemente frontend)
+* Repasamos la teoría que vamos a necesitar para implementar nuestros componentes.
+
+
+BLOQUEANTES:
+* No tengo internalizado el conocimiento necesario para implementar data binding
+* Dependo del avance  de otra tarea para poder terminar de codear mi parte.
+
+
+</p>
+</details>
+
+<details><summary>Flor</summary>
+<p>
+
+Tareas realizadas en el día:
+* Participé de un meet grupal donde vimos información.
+* Voté en una encuesta para decidir el logo de la página.
+* Defini mis tasks
+
+Observaciones:
+* Tengo que averiguar cómo realizar mis tasks.
+
+Bloqueantes:
+* El trabajo está siendo muy exigente y me agota.
+
+</p>
+</details>
+
+<details><summary>Emi</summary>
+<p>
+
+Tareas realizadas en el día:
+* Tuvimos una meet grupal para crear las TK de los ejercicios que repartimos ayer.
+* Cree mis TK y las subí al repositorio
+
+Observaciones:
+* Tuve ayuda de la scrum 
+* Yani me pasó material para poder realizar mis tareas
+
+Bloqueantes:
+* Estoy quemada, cansada y entiendo poco y nada, es un mes muy intenso y no puedo dedicarle el tiempo que quisiera al estudio, decayó la moral.
+
+
+</p>
+</details>
+
+<details><summary>Hernan</summary>
+<p>
+
+TAREAS REALIZADAS:
+* Cree un proyecto de prueba con Django para practicar la creación de un ABM.
+* Lei y vi material de Django
+* Leí los pdfs de material proporcionado por una compañera de scrum.
+* Despeje algunas dudas con el equipo.
+* No pude participar del meet, pero lei el resumen de lo realizado en el mismo.
+
+OBSERVACIONES:
+* Debo leer material de JSON y Django.
+* Debo leer material sobre consumir APIs
+
+BLOQUEANTES:
+* No pude unirme al meet donde mis compañeros trabajaron sobre algunos temas en los que yo también debo trabajar.
+
+</p>
+</details>
+
+<details><summary>Santi</summary>
+<p>
+
+TAREAS REALIZADAS:
+* creando módulo Formulario Envíos
+* buscar material correspondiente
+* hacer pull
+* cree la TK68
+
+OBSERVACIONES:
+* crear componente modal dentro del html de promociones bancarias https://github.com/Yanina-Unrein/MyVet_TSDWAD/issues/225
+* juntarse con Hernan para resolver la 4
+
+BLOQUEANTES:
+* la tarea 4 para módulo Formularios Envíos no corresponde, lo voy a dejar y enfocarme en la 7 y 8
+
+</p>
+</details>
+
+<details><summary>Uriel</summary>
+<p>
+
+Tareas realizadas en el día:
+* No hice mucho
+
+Observaciones:
+* No tengo observaciones
+
+Bloqueantes:
+* Falta de tiempo
+
+</p>
+</details>
+
+<details><summary>Yani</summary>
+<p>
+
+Tareas realizadas en el día:
+* termine y pase las guías de Django al grupo Backend
+* arregle el responsive de mi componente buscar por animales
+* arregle las imagenes del componente buscar por animales, las volví cuadradas para que queden redonditas en la vista
+* arme unos logos nuevos de muestra para ver si gustaban renovar el logo de MyVet
+* hice una encuesta en el grupo por el log
+
+
+Observaciones:
+* votamos los logos que diseñe en el grupo por una encuesta de whatssap
+* participe en el meet grupal, ayude a miembros del equipo y vimos info 
+
+Bloqueantes:
+* el poco tiempo que nos dan para aprender todo
+* el material que subieron es poco y le falta todo lo del sprint
+
+</p>
+</details>
+
+## 17/05/23
+<details><summary>Aylen</summary>
+<p>
+
+TAREAS REALIZADAS:
+* Me reuní con algunos miembros del equipo para avanzar con las tareas.
+* Creamos un JSON con los productos e intentamos instalar entre todos json server para intentar hacer una petición GET
+
+OBSERVACIONES:
+* Se dejó creado el JSON y se instaló el json server correctamente.
+* Intentamos instalar httpClient para poder realizar las peticiones.
+
+BLOQUEANTES:
+* No logramos hacer funcionar la petición porque el subscribe no funcionaba y no sabíamos por qué.
+* Esto de tener sprints cortos y no tener clases nos está pasando mucha factura porque no sabemos lo que estamos haciendo y solamente estamos copiando.
+
+</p>
+</details>
+
+<details><summary>Flor</summary>
+<p>
+
+Tareas realizadas en el día:
+* Participé en un meet en el que instalamos Json (debo completar)
+
+Observaciones:
+* ninguna
+
+Bloqueantes:
+* Cansancio físico y mental.
+
+</p>
+</details>
+
+<details><summary>Emi</summary>
+<p>
+
+Tareas realizadas en el día:
+* Asistí a la clase de Programador Web
+* Leí material sobre Databinding del ISPC
+
+Observaciones:
+* ninguna
+
+Bloqueantes:
+* Estuve al borde de la crisis nerviosa por lo que no pude avanzar prácticamente nada
+
+</p>
+</details>
+
+<details><summary>Hernan</summary>
+<p>
+
+TAREAS REALIZADAS:
+* Hicimos meet grupal para configurar Django en el repositorio.
+* Lei material de Django.
+
+OBSERVACIONES:
+* Surgieron varios inconvenientes y era muy tarde para resolverlos.
+
+BLOQUEANTES:
+* El material subido a la plataforma virtual del ISPC está bastante incompleto y tuvimos que complementar con material de otras paginas.
+
+</p>
+</details>
+
+<details><summary>Santi</summary>
+<p>
+
+TAREAS REALIZADAS:
+* pull origin Develop
+* cree la TK68
+* asistí a clases de programación
+
+OBSERVACIONES:
+* juntarse con Hernan para resolver la 4
+
+BLOQUEANTES:
+* la tarea 4 para módulo Formularios Envíos no corresponde, lo voy a dejar y enfocarme en la 7 y 8
+
+</p>
+</details>
+
+<details><summary>Uriel</summary>
+<p>
+
+Tareas realizadas en el día:
+* No hice mucho
+
+Observaciones:
+* No tengo observaciones
+
+Bloqueantes:
+* Falta de tiempo
+
+</p>
+</details>
+
+<details><summary>Yani</summary>
+<p>
+
+Tareas realizadas en el día:
+* Cree el proyecto de Django en el proyecto y implemente las clases del mismo para hacer los modelos de la base de datos y complete mi tarea del repositorio
+* cree la pull request para mergearlo a la rama Develop
+* estuve viendo info para hacer la filtración por categorías y animales con Json server
+* corregí los errores de las clases de Django y levante las tablas con MySQL Workbench y volvi a hacer pull request
+
+Observaciones:
+* asistí a la clase del ispc
+* hicimos meet grupal para resolver lo del JSON y HTTPS Client de Angular, teníamos errores y estábamos muy cansados y quemados
+
+Bloqueantes:
+* el poco tiempo que nos dan para aprender todo
+* el material que subieron es poco y le falta todo lo del sprint
+
+
+</p>
+</details>
+
+## 18/05/23
+<details><summary>Aylen</summary>
+<p>
+
+TAREAS REALIZADAS:
+* Me reuní con las chicas para ayudar a Emi a crear el módulo forms
+* Asistí a la clase de inglés 
+
+OBSERVACIONES:
+* Emi pudo crear los formularios y hacer la PR
+* Yani terminó su tarea de DJango
+
+BLOQUEANTES:
+* Llegué cansada y no pude ser de mucha ayuda.
+* No tengo ni idea de cómo hacer lógica en typescript 
+
+</p>
+</details>
+
+<details><summary>Flor</summary>
+<p>
+
+Tareas realizadas en el día:
+* Cree el componente Datos de tarjeta
+* Cree el componente Lista de deseos
+
+Observaciones:
+* Me ayudaron mis compañeras :heart:
+
+Bloqueantes:
+* Cansancio
+
+</p>
+</details>
+
+<details><summary>Emi</summary>
+<p>
+
+Tareas realizadas en el día:
+* Hicimos meet con Yani y la scrum Aylu
+* Agregué el logo nuevo a la página de inicio
+* Cree el módulo Forms
+* Cree los componentes ‘Inicio Sesión’ y ‘Registrarse’
+* Hice pull request
+* Actualicé el Readme
+
+Observaciones:
+* Tanto Yani como Aylen me ayudaron a crear el módulo y los componentes
+* Ambas me aprobaron los pull request
+
+Bloqueantes:
+* Ninguno (estoy quemada y cansada, pero no me bloqueó para poder avanzar)
+
+</p>
+</details>
+
+<details><summary>Hernan</summary>
+<p>
+
+TAREAS REALIZADAS:
+* Asisti a la clase de ingles.
+* No pude conectarme al meet grupal, pero lei material de Django.
+
+OBSERVACIONES:
+* Ninguna
+
+BLOQUEANTES:
+* Dispuse de poco tiempo.
+* Poco material brindado por el ispc.
+
+</p>
+</details>
+
+<details><summary>Santi</summary>
+<p>
+
+TAREAS REALIZADAS:
+* Hice pull origin Develop.
+* al hacer pull surgió un error de compilación en “app.module.ts”, voy a repararlo.
+* Yani brindó la solución (era corregir las importaciones de buscar-animales.ts)
+* agregué el modal a promociones bancarias
+* Además dejé en standby el componente formulario-envío, para ser reubicado y utilizado posteriormente. 
+* TK68 avanzada https://github.com/Yanina-Unrein/MyVet_TSDWAD/issues/242
+* Avanzó sobre la tarea 8: Crear componente para mostrar tipos de envío: Crear vista que muestre las opciones de envío de la página. Rutear de modo que se acceda desde el componente ‘promociones bancarias’ -> Modal (Santi)
+* realicé el sub componente como modal bootstrap basándome en el anterior “promociones bancarias”, resultando en 3 botones con modal (TK69, TK68).  
+
+OBSERVACIONES:
+* Hernán dijo que no va a hacer la tarea 4
+* Tarea 7: Crear componente para mostrar promociones bancarias: Crear vista que muestre una lista con las promociones bancarias disponibles. Rutear de modo que se acceda desde el componente ‘promociones bancarias’ -> Modal (Santi)
+* Tarea 8: Crear componente para mostrar tipos de envío: Crear vista que muestre las opciones de envío de la página. Rutear de modo que se acceda desde el componente ‘promociones bancarias’ -> Modal (Santi)
+* mañana: testerar si en mobile se ve correcto y asociarme con emi para la 4, “fijate que quede bien responsive mobile, tablet, web”, 
+* el estilo mándalo al archivo .css porque ahí no va, porque no es la estructura del html así acá, aca arrancamos desde body y esa etiqueta <style> va por arriba de body y nuevamente no es buena práctica, siempre conviene poner los estilos en un archivo css.
+
+BLOQUEANTES:
+* Dada la tarea 7: 
+* Crear componente para mostrar promociones bancarias: Crear vista que muestre una lista con las promociones bancarias disponibles. Rutear de modo que se acceda desde el componente ‘promociones bancarias’ -> Modal (Santi)
+* Necesito: que otro compañero chequee si el ruteo esté correcto según la consigna.
+* terminar Tarea 7, buscar responsable o tomar iniciativa.
+
+
+</p>
+</details>
+
+<details><summary>Uriel</summary>
+<p>
+
+Tareas realizadas en el día:
+* Estuve practicando con ejercicios viejos de python
+* Investigué sobre los usuarios y permisos de django
+
+Observaciones:
+* No tengo observaciones
+
+Bloqueantes:
+* No tuve bloqueantes
+
+</p>
+</details>
+
+<details><summary>Yani</summary>
+<p>
+
+Tareas realizadas en el día:
+* pase código faltante de mi componente buscar animales al grupo ya que lo elimine sin darme cuenta 
+* realizamos meet grupal de 18 a 20:30 para ayudar a compañeros desarrolladores con sus tareas
+* le di un efecto hover al componente buscar por animales
+
+Observaciones:
+* asistí a la clase del ispc de inglés luego
+* se creó módulo form, componentes iniciar sesion y registrarse y se rutearon al componente inicio del módulo page
+* se cambió el logo de MyVet por el nuevo :heart:
+* no recuerdo bien lo hice en estos días, se me mezcla todo..perdón 
+
+Bloqueantes:
+* el poco tiempo que nos dan para aprender todo
+* el material que subieron es poco y le falta todo lo del sprint 🥺
+
+</p>
+</details>
