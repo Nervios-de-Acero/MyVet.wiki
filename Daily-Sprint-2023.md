@@ -1947,3 +1947,122 @@ Bloqueantes:
 
 </p>
 </details>
+
+## 19/05/23
+<details><summary>Aylen</summary>
+<p>
+
+TAREAS REALIZADAS:
+* Me sumé a una reunión con Yani, Flor y Uriel para que Flor hiciera su tarea.
+
+OBSERVACIONES:
+* Resolví lo de Json server y httpclient, hice commits accidentalmente y los reverti
+* Creé la PR para que Hernan haga los commits de nuevo
+* Yani creó un doc para dejarle los pasos a Hernán para corregir todo.
+
+BLOQUEANTES:
+* No seguí con mi tarea porque me sentía mal
+
+</p>
+</details>
+
+<details><summary>Flor</summary>
+<p>
+
+Tareas realizadas en el día:
+* Modifiqué el formato del componente Footer.
+
+Observaciones:
+* Tomamos las decisiones de cómo queríamos que se viera el nuevo footer en un meet junto a dos compañeras :3
+
+Bloqueantes:
+* Ninguno.
+
+</p>
+</details>
+
+<details><summary>Emi</summary>
+<p>
+
+Tareas realizadas en el día:
+* Ninguna
+
+Observaciones:
+* Estudié material del ISPC
+
+Bloqueantes:
+* Ninguno, completé mis tareas pendientes por lo que no tenía con que avanzar.
+
+</p>
+</details>
+
+<details><summary>Hernan</summary>
+<p>
+
+TAREAS REALIZADAS
+* Realice correcciones en el pull request que realice a mi rama que contenía errores en la ubicación del archivo db.json y ruteos e importaciones de algunos modulos.
+* Leí en el grupo todos los avances que realizaron los compañeros de Scrum.
+
+OBSERVACIONES:
+* Ninguna
+
+BLOQUEANTES:
+* Poco tiempo 
+
+</p>
+</details>
+
+<details><summary>Santi</summary>
+<p>
+
+TAREAS REALIZADAS:
+* Hice pull origin Develop
+* saqué el ccs inline de los componentes promociones bancarias
+* Hice pull origin Develop
+* revisé la versión mobile de los componentes y encontré errores.
+* hice git commit -m "agregué responsive mobile en PromocionesBancarias"
+* Al revisar la tarea 4, concluí que no es posible ponerla en escena en el servidor ya que no hay proceso de compra realizado previamente, por lo que el componente que da suelto dentro del código para ser usado posteriormente.
+* resolví conflictos en el pull request y avisé de errores en la rama Develop con respecto a  catalogo.html y catalogo.css
+
+OBSERVACIONES:
+* Ninguna
+
+BLOQUEANTES:
+* Ninguno
+
+</p>
+</details>
+
+<details><summary>Uriel</summary>
+<p>
+
+Tareas realizadas en el día:
+* Creé los usuarios y administradores desde django-admin
+* Le dí los permisos a dichos usuarios
+
+Observaciones:
+* No tengo observaciones
+
+Bloqueantes:
+* Falta de tiempo
+
+</p>
+</details>
+
+<details><summary>Yani</summary>
+<p>
+
+Tareas realizadas en el día:
+* pase código faltante de mi componente buscar animales a un miembro del grupo ya que lo elimine sin darme cuenta y en el update de ayer no le apareció en su pull Develop
+* realizamos meet grupal de 18 a 20:30 para ayudar a compañeros desarrolladores con sus tareas, crear componentes y darles estilos
+
+Observaciones:
+* :cat: + :flushed:  
+
+Bloqueantes:
+
+* el poco tiempo que nos dan para aprender todo
+* el material que subieron es poco y le falta todo lo del sprint 🥺
+
+</p>
+</details>
