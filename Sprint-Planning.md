@@ -24,3 +24,5 @@ Se vieron las tareas pendientes del Sprint 1 debido a cambios y agregado  de rú
 Se establecieron las tareas  y se marcó el objetivo del Sprint, se repartieron las mismas en base a los conocimientos de los miembros y cómo se sentían cómodos trabajando. 
 Se estipularon días de reunión y horarios dependiendo de la disponibilidad del equipo.
 
+## Sprint 3
+
