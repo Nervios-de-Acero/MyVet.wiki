@@ -25,4 +25,4 @@ Se establecieron las tareas  y se marcó el objetivo del Sprint, se repartieron 
 Se estipularon días de reunión y horarios dependiendo de la disponibilidad del equipo.
 
 ## Sprint 3
-Una vez finalizado el Sprint2, se realizó un reunión para especificar las tareas solicitadas. Se repartió las tardeas por integreantes con respecto a las funciones atribuidas.
+Reunión para especificar las tareas solicitadas. Revisión de tareas del sprint 2. Asignación de tardeas por integrantes con respecto a sus funciones. El equipo de frontend deberá crear formularios reactivos con peticiones. El equipo de backend deberá definición Api Rest y endpoints necesarios.
