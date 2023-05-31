@@ -2070,26 +2070,20 @@ Bloqueantes:
 
 # Sprint 3
 ## 29/05/23
-<details><summary>Aylen</summary>
-<p>
-
-CONTENIDO
-
-</p>
-</details>
-
-<details><summary>Florencia</summary>
-<p>
-
-CONTENIDO
-
-</p>
-</details>
-
 <details><summary>Hernán</summary>
 <p>
 
-CONTENIDO
+29/05
+
+TAREAS REALIZADAS:
+Comence la creación de un panel CRUD en Django. 
+Lei material y segui tutoriales de Angular y Django.
+
+OBSERVACIONES:
+El material esta incompleto.
+
+BLOQUEANTES:
+El material del ISPC para creación de panel CRUD en Django no tiene información sobre conexión con la base de datos.
 
 </p>
 </details>
@@ -2097,9 +2091,20 @@ CONTENIDO
 <details><summary>Santiago</summary>
 <p>
 
-CONTENIDO
+🗓️ 29/05/23
+Buenas noches Santiago, este es el registro de lo que hice hoy:
+TAREAS REALIZADAS:
+estudié las tareas atribuidas al scrummaster 
+revisé dailys y avisé a mis compañeros sobre la escasez
+BLOQUEANTES:
+necesito ayuda para resolver las rúbricas, específicamente:
+veo cosas del sprint 2 que son del sprint 3, igualmente no creo que sea urgente.
+PENDIENTES:
+cargar dailys
+#TK91 - Crear el componente menú de usuario. (Santi) (Usar Bootstrap)
+agregar formulario de envío al forms
 
-</p>
+ </p>
 </details>
 
 <details><summary>Uriel</summary>
@@ -2113,7 +2118,19 @@ CONTENIDO
 <details><summary>Yanina</summary>
 <p>
 
-CONTENIDO
+*Tareas realizadas en el día:
+	-el sábado  27 cree mis task en el repositorio
+	-lei un poco de material del ispc
+	-cree otro proyecto a parte del grupal para practicar lo de los endpoints
+	-mire videos de código facilito de python
+
+*Observaciones 
+	-aprovecho la semana del backend de código facilito para ver python y django
+	
+
+*Bloqueantes 
+	-estoy cansada mentalmente
+	-no me da el dia y la vida para leer, llegar con las cosas del sprint
 
 </p>
 </details>
