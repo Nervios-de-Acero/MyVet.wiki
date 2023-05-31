@@ -2126,3 +2126,57 @@ agregar formulario de envío al forms
 
 </p>
 </details>
+
+## 30/05/23
+<details><summary>Aylen</summary>
+<p>
+
+🗓️30/05/23
+Mi resumen del día:
+
+TAREAS REALIZADAS:
+Redacté mis tasks y me las asigné.
+
+OBSERVACIONES:
+Repasé un poco los temas que necesito para hacer mis tareas.
+
+BLOQUEANTES:
+Hoy siento que no me da la vida para hacer todo. Necesito más tiempo.
+
+</p>
+
+<details><summary>Santiago</summary>
+<p>
+
+🗓️ 30/05/23
+Buenas noches Santiago, este es el registro de lo que hice hoy:
+TAREAS REALIZADAS:
+revisé y cargué dailys a la wiki
+revisamos las rúbricas con Yanina
+
+BLOQUEANTES:
+
+PENDIENTES:
+#TK91 - Crear el componente menú de usuario. (Santi) (Usar Bootstrap)
+#TK88 - Crear servicio para implementar método POST para registro. (Submit del formulario) (Santi)
+
+</p>
+
+<details><summary>Yanina</summary>
+<p>
+
+30/05/2023
+
+*Tareas realizadas en el día:
+	-seguí con el proyecto paralelo para practicar (es igual al de nuestro backend), levante el panel admin y agregue un producto
+	-lei un poco de material del ispc
+	-mire videos de código facilito de python y django, python consumo de API rest  y Django creación de API Rest, Endpoint y crear un proyecto de cero.
+
+*Observaciones 
+	-aprovecho la semana del backend de código facilito para ver python y django
+-si es con paciencia y tiempo  puedo entender y hacer las cosas
+	
+*Bloqueantes 
+	-no me da el dia y la vida para leer, llegar con las cosas del sprint
+
+</p>
