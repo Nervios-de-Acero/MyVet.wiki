@@ -2107,14 +2107,6 @@ agregar formulario de envío al forms
  </p>
 </details>
 
-<details><summary>Uriel</summary>
-<p>
-
-CONTENIDO
-
-</p>
-</details>
-
 <details><summary>Yanina</summary>
 <p>
 
