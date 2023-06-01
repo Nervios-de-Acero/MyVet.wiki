@@ -2143,6 +2143,7 @@ Repasé un poco los temas que necesito para hacer mis tareas.
 BLOQUEANTES:
 Hoy siento que no me da la vida para hacer todo. Necesito más tiempo.
 <p>
+</details>
 
 <details><summary>Santiago</summary>
 <p>
@@ -2159,6 +2160,7 @@ PENDIENTES:
 #TK91 - Crear el componente menú de usuario. (Santi) (Usar Bootstrap)
 #TK88 - Crear servicio para implementar método POST para registro. (Submit del formulario) (Santi)
 <p>
+</details>
 
 <details><summary>Yanina</summary>
 <p>
@@ -2177,3 +2179,4 @@ PENDIENTES:
 *Bloqueantes 
 	-no me da el dia y la vida para leer, llegar con las cosas del sprint
 <p>
+</details>
