@@ -2237,7 +2237,6 @@ PENDIENTES:
 </p>
 </details>
 
-## 31/05/23
 <details><summary>Yanina</summary>
 <p>
 
