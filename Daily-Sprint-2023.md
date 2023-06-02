@@ -2229,7 +2229,6 @@ revisé y cargué dailys a la wiki
 cree la #TK88 - Crear servicio para implementar método POST para registro. (Submit del formulario) (Santi)
 
 BLOQUEANTES:
-- 
 
 PENDIENTES:
 #TK91 - Crear el componente menú de usuario. (Santi) (Usar Bootstrap)
