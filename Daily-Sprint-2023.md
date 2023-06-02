@@ -2180,3 +2180,77 @@ PENDIENTES:
 	-no me da el dia y la vida para leer, llegar con las cosas del sprint
 <p>
 </details>
+
+# Sprint 3
+## 31/05/23
+<details><summary>Hernán</summary>
+<p>
+
+TAREAS REALIZADAS:
+Asistí a la clase de programación
+Realicé consultas en la clase, pero no fueron explicadas como esperaba.
+De todas maneras, pude resolver un problema que tenia con la conexión del panel CRUD de Django-admin y la base de datos.
+
+OBSERVACIONES:
+Ahora puedo avanzar con otras tareas.
+
+BLOQUEANTES:
+Dispongo de muy poco tiempo para el ispc, y las tareas son cada vez mas complejas y demandantes.
+
+</p>
+</details>
+
+## 31/05/23
+<details><summary>Emi</summary>
+<p>
+
+*Tareas realizadas en el día:
+Asistí a la clase de programación
+Cree las TK #89 #90
+Cree el Módulo “Usuario” con el Componente “Perfil”
+Cree la carpeta Servicios y moví el servicio “Productos” dentro de la carpeta
+Cree el servicio “LogIn” y dejé comentadas las funciones que se deben crear
+Subí todo al repo y cree una pull request para mergear los cambios
+
+*Observaciones:
+Me ayudó Aylen
+
+*Bloqueantes:
+No entiendo un pito, toy en crisis, probablemente abandone porque no entiendo nada de lo que estoy haciendo :’)
+
+</p>
+</details>
+
+## 31/05/23
+<details><summary>Santiago</summary>
+<p>
+
+Buenas noches Santiago, este es el registro de lo que hice hoy:
+TAREAS REALIZADAS:
+revisé y cargué dailys a la wiki
+cree la #TK88 - Crear servicio para implementar método POST para registro. (Submit del formulario) (Santi)
+BLOQUEANTES:
+
+PENDIENTES:
+#TK91 - Crear el componente menú de usuario. (Santi) (Usar Bootstrap)
+
+</p>
+</details>
+
+## 31/05/23
+<details><summary>Yanina</summary>
+<p>
+
+*Tareas realizadas en el día:
+	-seguí con el proyecto paralelo para practicar (es igual al de nuestro backend), levante el panel admin y agregue productos y corrobore que estén en la base de datos
+	-seguí mirando el video de código facilito de django creación de API Rest, Endpoint 
+
+*Observaciones 
+	-aprovecho la semana del backend de código facilito para ver python y django
+-si es con paciencia y tiempo  puedo entender y hacer las cosas
+	
+*Bloqueantes 
+	-no tengo el tiempo necesario para estudiar y hacer el sprint
+
+</p>
+</details>
