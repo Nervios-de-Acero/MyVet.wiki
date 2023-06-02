@@ -2181,7 +2181,6 @@ PENDIENTES:
 <p>
 </details>
 
-# Sprint 3
 ## 31/05/23
 <details><summary>Hernán</summary>
 <p>
@@ -2200,7 +2199,6 @@ Dispongo de muy poco tiempo para el ispc, y las tareas son cada vez mas compleja
 </p>
 </details>
 
-## 31/05/23
 <details><summary>Emi</summary>
 <p>
 
@@ -2221,7 +2219,6 @@ No entiendo un pito, toy en crisis, probablemente abandone porque no entiendo na
 </p>
 </details>
 
-## 31/05/23
 <details><summary>Santiago</summary>
 <p>
 
