@@ -192,7 +192,7 @@ BLOQUEANTES:
 
 ## 26/05
 
-### Hernan:
+Hernan:
 
 TAREAS REALIZADAS:
 
@@ -327,7 +327,7 @@ BLOQUEANTES:
 
 ## 27/04
 
-### Hernan:
+Hernan:
 
 TAREAS REALIZADAS:
 
@@ -439,7 +439,7 @@ BLOQUEANTES:
 
 ## 28/04
 
-### Hernan:
+Hernan:
 
 TAREAS REALIZADAS:
 * No realice ninguna actividad del ISPC
@@ -542,7 +542,7 @@ BLOQUEANTES:
 ## 02/05
 
 
-### Hernan:
+Hernan:
 
 TAREAS REALIZADAS:
 
@@ -650,7 +650,7 @@ BLOQUEANTES:
 ## 03/05
 
 
-### Hernan:
+Hernan:
 
 
 TAREAS REALIZADAS:
@@ -761,7 +761,7 @@ BLOQUEANTES:
 
 ## 04/05
 
-### Hernan:
+Hernan:
 
 TAREAS REALIZADAS:
 * Realizamos un meet en el cual mis compañeros me explicaron de mejor manera el ruteo en angular.
@@ -861,7 +861,7 @@ BLOQUEANTES:
 
 ## 05/03
 
-### Hernan:
+Hernan:
 
 TAREAS REALIZADAS:
 
