@@ -61,7 +61,7 @@ Este es el registro de trabajo diario de cada integrante.
 
 ## 25/04
 
-### Hernan:
+Hernan:
 
 TAREAS REALIZADAS:
 * Repase sentencias y relaciones en SQL.
@@ -75,7 +75,7 @@ OBSERVACIONES:
 BLOQUEANTES:
 * Ninguno
 
-### Aylen:
+Aylen:
 
 TAREAS REALIZADAS:
 * Eliminé mi rama vieja de manera local y remota.
@@ -92,7 +92,7 @@ BLOQUEANTES:
 * * No puedo subir mi parte del script hasta que hayan subido el archivo para completar.
 * * No pude adelantar mucho  de Angular porque hoy fui a la oficina presencial.
 
-### Uriel:
+Uriel:
 
 TAREAS REALIZADAS
 * No pude avanzar con las tareas
@@ -104,7 +104,7 @@ BLOQUEANTES:
 * Estuve ocupado con cosas de la facultad.
 
 
-### Yani:
+Yani:
 
 
 TAREAS REALIZADAS:
@@ -125,7 +125,7 @@ BLOQUEANTES::
 * comencé tarde debido a mi trabajo
 * terminé mi tarea de la BD pero sin el script grupal no la puedo subir y cerrar
 
-### Noe:
+Noe:
 
 
 
@@ -145,7 +145,7 @@ OBSERVACIONES:
 BLOQUEANTES:
 * Tuve un inconveniente doméstico que me retrasó en mis actividades.
 
-### Emi:
+Emi:
 
 
 
@@ -159,7 +159,7 @@ TAREAS REALIZADAS:
 * redacté y subí al repositorio las TK #48 y #49
 * tuvimos una reunión espontánea de 21:50hs a 23:20hs con algunxs miembros del equipo para terminar de despejar dudas sobre SQL y terminar tareas en conjunto
 
-### Flor:
+Flor:
 
 
 TAREAS REALIZADAS:
@@ -174,7 +174,7 @@ Observaciones:
 Bloqueantes:
 * No sabía por dónde empezar y tuve que pedir ayuda.
 
-### Santi:
+Santi:
 
 TAREAS REALIZADAS:
 * confeccioné código para el “.py” de la BDD, específicamente la clase “sucursales”.
