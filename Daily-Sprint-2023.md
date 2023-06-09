@@ -209,7 +209,7 @@ BLOQUEANTES:
 * Ninguno
 
 
-### Aylen:
+Aylen:
 
 TAREAS REALIZADAS:
 * Hice la tabla producto_sucursales y la agregué al script.
@@ -225,7 +225,7 @@ BLOQUEANTES:
 * Necesito estudiar más el material de Angular y TypeScript para empezar a trabajar.
 * No pude ir a clase o asistir al meet de hoy porque tuve que ir a hacerme estudios.
 
-### Uriel:
+Uriel:
 
 TAREAS REALIZADAS_
 * Eliminé la rama que utilicé el año pasado y creé una nueva.
@@ -412,7 +412,7 @@ BLOQUEANTES:
 * Ninguno
 
 
-### Flor:
+Flor:
 
 
 
@@ -425,7 +425,7 @@ BLOQUEANTES:
 * Ninguno
 
 
-### Santi:
+Santi:
 TAREAS REALIZADAS:
 * sin actividad
 
@@ -451,7 +451,7 @@ BLOQUEANTES:
 * Tuve mucho trabajo
 
 
-### Aylen:
+Aylen:
 TAREAS REALIZADAS:
 * No realicé ninguna tarea del ISPC hoy.
 
@@ -461,7 +461,7 @@ OBSERVACIONES:
 BLOQUEANTES:
 * No pude asistir a la meet del día de ayer y estuve con mucho trabajo estos días por lo que no pude ver nada de angular tampoco.
 
-### Uriel:
+Uriel:
 
 TAREAS REALIZADAS:
 * Avancé con la teoría brindada por el ispc
@@ -473,7 +473,7 @@ BLOQUEANTES:
 * Ninguno 
 
 
-### Yani:
+Yani:
 
 TAREAS REALIZADAS:
 * No realice ninguna actividad del ISPC
@@ -485,7 +485,7 @@ BLOQUEANTES:
 * Tenía trabajo acumulado y enfoque mi dia en eso.
 
 
-### Noe:
+Noe:
 
 TAREAS REALIZADAS:
 * Mire videos de Angular .
@@ -499,7 +499,7 @@ BLOQUEANTES:
 * Contratiempos, imprevistos.
 
 
-### Emi:
+Emi:
 
 TAREAS REALIZADAS:
 * Estudié Typescript y Angular
@@ -513,7 +513,7 @@ BLOQUEANTES:
 
 
 
-### Flor:
+Flor:
 
 TAREAS REALIZADAS:
 * Estudié Angular
