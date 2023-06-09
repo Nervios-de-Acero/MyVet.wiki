@@ -528,7 +528,7 @@ BLOQUEANTES:
 * Ninguno
 
 
-### Santi:
+Santi:
 TAREAS REALIZADAS:
 * Estudié: ¿Qué es un componente en Angular?
 
@@ -572,7 +572,7 @@ BLOQUEANTES:
 * Tengo mucho material del ISPC atrasado.
 
 
-### Uriel:
+Uriel:
 
 TAREAS REALIZADAS:
 * No pude avanzar con las tareas
@@ -584,7 +584,7 @@ BLOQUEANTES:
 * Falta de tiempo
 
 
-### Yani:
+Yani:
 
 TAREAS REALIZADAS:
 * no pude realizar mucho con respecto al proyecto porque no estaba la app de angular
@@ -597,7 +597,7 @@ BLOQUEANTES:
 * no tuve tiempo libre para sentarme a leer sobre angular
 
 
-### Noe:
+Noe:
 
 TAREAS REALIZADAS:
 * no pude realizar mucho con respecto al proyecto porque no estaba la app de angular
@@ -609,7 +609,7 @@ OBSERVACIONES:
 BLOQUEANTES:
 * no tuve tiempo libre para sentarme a leer sobre angular
 
-### Emi:
+Emi:
 
 TAREAS REALIZADAS:
 * Estudié Angular
@@ -622,7 +622,7 @@ OBSERVACIONES:
 BLOQUEANTES:
 * Ninguno
 
-### Flor:
+Flor:
 
 TAREAS REALIZADAS:
 * Tuvimos un meet con el grupo para hablar de los módulos, historias de usuarios y tareas a realizar.
@@ -633,7 +633,7 @@ OBSERVACIONES:
 BLOQUEANTES:
 * Ninguno
 
-### Santi:
+Santi:
 
 TAREAS REALIZADAS:
 * repasé angular con respecto a algunos módulos
@@ -665,7 +665,7 @@ BLOQUEANTES:
 * Ninguno
 
 
-### Aylen: 
+Aylen: 
 
 TAREAS REALIZADAS:
 * Descargué el proyecto Angular en mi repositorio local y le instalé las dependencias.
@@ -683,7 +683,7 @@ BLOQUEANTES:
 * Mi componente tiene un error de compilación porque no tiene las imágenes, tengo que hacer otro pull a Develop para traerlas.
 
 
-### Uriel:
+Uriel:
 
 
 
@@ -700,7 +700,7 @@ BLOQUEANTES:
 * Ninguno 
 
 
-### Yani:
+Yani:
 
 TAREAS REALIZADAS:
 * vi la clase del ispc para poder entender más de angular
@@ -716,7 +716,7 @@ BLOQUEANTES:
 
 
 
-### Noe:
+Noe:
 
 TAREAS REALIZADAS:
 * Mire videos de angular.
@@ -730,7 +730,7 @@ BLOQUEANTES:
 * No comprender demasiado.
 * No pude  avanzar demasiado.
 
-### Emi:
+Emi:
 TAREAS REALIZADAS:
 * Asistí a la clase de Programación
 * Cree el componente “Inicio” en Angular
@@ -745,10 +745,10 @@ BLOQUEANTES:
 * Tuvimos que esperar a que un compa suba la aplicación con la que teníamos que trabajar para poder avanzar
 
 
-### Flor: 
+Flor: 
 
 
-### Santi: 
+Santi: 
 
 TAREAS REALIZADAS:
 * participé de la clase de angular donde se repasó módulos y componentes
@@ -775,7 +775,7 @@ BLOQUEANTES:
 * Ninguno
 
 
-### Aylen:
+Aylen:
 
 
 TAREAS REALIZADAS:
@@ -789,7 +789,7 @@ OBSERVACIONES:
 BLOQUEANTES:
 * No tuve ningún bloqueante
 
-### Uriel:
+Uriel:
 
 TAREAS REALIZADAS:
 * Leí teoría de Angular
@@ -802,7 +802,7 @@ OBSERVACIONES:
 BLOQUEANTES:
 * Ninguno
 
-### Yani:
+Yani:
 
 TAREAS REALIZADAS:
 * mire un video de angular de ruteo y leí el material del ispc
@@ -816,7 +816,7 @@ OBSERVACIONES:
 BLOQUEANTES:
 * el tiempo
 
-### Noe:
+Noe:
 
 TAREAS REALIZADAS:
 * Reunión con el equipo para la creación de los componentes.
