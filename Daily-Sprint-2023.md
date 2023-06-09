@@ -241,7 +241,7 @@ BLOQUEANTES:
 * Estuve todo el día fuera de mi casa cursando.
 
 
-### Yani:
+Yani:
 
 TAREAS REALIZADAS:
 * presté atención a la clase de la comisión 3 que nos tocaba hoy ya que hablaban de material sobre angular y cómo trabajar con las ramas, importante para el proyecto.
@@ -259,7 +259,7 @@ BLOQUEANTES:
 * no prescindir de todo el dia para hacer las cosas o estudiar debido al trabajo
 
 
-### Noe:
+Noe:
 
 TAREAS REALIZADAS:
 * Revise el material de la plataforma. 
@@ -280,7 +280,7 @@ BLOQUEANTES:
 * Tuve un inconveniente con la conexión a internet.
 
 
-### Emi:
+Emi:
 
 TAREAS REALIZADAS:
 * Asistí a la clase sincrónica del módulo Programador Web
@@ -297,7 +297,7 @@ BLOQUEANTES:
 * tuve que hacer tareas extras en mi trabajo por lo que eso me demoró y desgastó
 
 
-### Flor:
+Flor:
 
 
 TAREAS REALIZADAS:
@@ -311,7 +311,7 @@ OBSERVACIONES:
 BLOQUEANTES:
 * Ninguno
 
-### Santi:
+Santi:
 
 TAREAS REALIZADAS:
 * investigué acerca de SPA angular con el objetivo de preparar el proyecto
@@ -344,7 +344,7 @@ BLOQUEANTES:
 
 
 
-### Aylen:
+Aylen:
 
 
 
@@ -359,7 +359,7 @@ BLOQUEANTES:
 * No puedo prestar mucha atención al grupo hoy porque tengo muchas tareas urgentes para el trabajo.
 
 
-### Uriel:
+Uriel:
 
 TAREAS REALIZADAS:
 * Leí un poco sobre Angular
@@ -372,7 +372,7 @@ BLOQUEANTES:
 
 
 
-### Yani:
+Yani:
 
 
 TAREAS REALIZADAS:
@@ -386,7 +386,7 @@ OBSERVACIONES:
 BLOQUEANTES:
 * no me alcanza el tiempo
 
-### Noe:
+Noe:
 
 TAREAS REALIZADAS:
 * Mire videos de typescript.
@@ -397,7 +397,7 @@ OBSERVACIONES:
 BLOQUEANTES:
 * Falta de tiempo por trabajo, estudio y vida en general.
 
-### Emi:
+Emi:
 
 
 
