@@ -874,7 +874,7 @@ OBSERVACIONES:
 BLOQUEANTES:
 * Ninguno
 
-### Aylen:
+Aylen:
 
 TAREAS REALIZADAS:
 * Nos reunimos en una meet con los compañeros para crear entre todos los componentes paso a paso.
@@ -888,7 +888,7 @@ BLOQUEANTES:
 * Me quiero echar, llegó la fiesta de la piñata interna (o algo así sugirió chatGPT)
 
 
-### Uriel:
+Uriel:
 
 TAREAS REALIZADAS:
 * Actualicé el repositorio local con los nuevos cambios
@@ -902,7 +902,7 @@ OBSERVACIONES:
 BLOQUEANTES:
 *Ninguno 
 
-### Yani:
+Yani:
 
 TAREAS REALIZADAS:
 * ayude a un miembro del equipo a ver si habia creado bien el componente footer, vimos como lo acomodo, ruteo, ayude a que lo suba al repositorio
@@ -916,7 +916,7 @@ BLOQUEANTES:
 * tengo sueño y quiero que termine todo  
 
 
-### Noe:
+Noe:
 
 TAREAS REALIZADAS:
 * Cree el componente footer en la carpeta shared.
@@ -933,7 +933,7 @@ BLOQUEANTES:
 * Ninguno
 
 
-### Emi:
+Emi:
 
 TAREAS REALIZADAS:
 * Realicé en angular el módulo ecommerce
@@ -950,7 +950,7 @@ BLOQUEANTES:
 * Tuve mucho trabajo y tengo mucho sueño
 
 
-### Flor:
+Flor:
 
 ### Santi:
 
