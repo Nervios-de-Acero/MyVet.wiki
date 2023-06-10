@@ -557,7 +557,7 @@ OBSERVACIONES:
 BLOQUEANTES:
 * Ninguno
 
-### Aylen:
+Aylen:
 
 TAREAS REALIZADAS:
 * Comencé a redactar las HU y las TK que me corresponden ([HU35] Y [HU45])
@@ -830,7 +830,7 @@ OBSERVACIONES:
 BLOQUEANTES:
 * Falta de tiempo .
 
-### Emi:
+Emi:
 
 TAREAS REALIZADAS:
 * Estudié Angular y avancé con los contenidos en la plataforma
@@ -841,12 +841,12 @@ OBSERVACIONES:
 BLOQUEANTES:
 * Tuve mucho trabajo ;(
 
-### Flor:
+Flor:
 
 
 
 
-### Santi:
+Santi:
 
 TAREAS REALIZADAS:
 
@@ -952,7 +952,7 @@ BLOQUEANTES:
 
 Flor:
 
-### Santi:
+Santi:
 
 TAREAS REALIZADAS:
 * repasé angular con respecto a algunos módulos y contenedores
