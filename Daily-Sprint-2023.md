@@ -2181,7 +2181,7 @@ PENDIENTES:
 <p>
 </details>
 
-## 31/05/23
+## <details><summary>31/05/23</summary>
 <details><summary>Hernán</summary>
 <p>
 
