@@ -2236,7 +2236,7 @@ PENDIENTES:
 </p>
 </details>
 
-Yanina
+<details><summary>Yanina</summary>
 <p>
 
 *Tareas realizadas en el día:
