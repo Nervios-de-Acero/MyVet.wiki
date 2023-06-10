@@ -969,7 +969,7 @@ BLOQUEANTES:
 
 
 # Sprint 2
-## 09/05/23
+## 09/05
 <details><summary>Aylen</summary>
 <p>
 
@@ -1081,7 +1081,7 @@ Bloqueantes:
 </p>
 </details>
 
-## 10/05/23
+## 10/05
 <details><summary>Aylen</summary>
 <p>
 
@@ -1199,7 +1199,7 @@ Bloqueantes:
 </p>
 </details>
 
-## 11/05/23
+## 11/05
 <details><summary>Aylen</summary>
 <p>
 
@@ -1317,7 +1317,7 @@ Bloqueantes:
 </p>
 </details>
 
-## 12/05/23
+## 12/05
 <details><summary>Aylen</summary>
 <p>
 
@@ -1424,7 +1424,7 @@ Bloqueantes:
 </p>
 </details>
 
-## 15/05/23
+## 15/05
 <details><summary>Aylen</summary>
 <p>
 
@@ -1555,7 +1555,7 @@ Bloqueantes:
 </p>
 </details>
 
-## 16/05/23
+## 16/05
 <details><summary>Aylen</summary>
 <p>
 
@@ -1689,7 +1689,7 @@ Bloqueantes:
 </p>
 </details>
 
-## 17/05/23
+## 17/05
 <details><summary>Aylen</summary>
 <p>
 
@@ -1808,7 +1808,7 @@ Bloqueantes:
 </p>
 </details>
 
-## 18/05/23
+## 18/05
 <details><summary>Aylen</summary>
 <p>
 
@@ -1948,7 +1948,7 @@ Bloqueantes:
 </p>
 </details>
 
-## 19/05/23
+## 19/05
 <details><summary>Aylen</summary>
 <p>
 
@@ -2069,7 +2069,7 @@ Bloqueantes:
 
 
 # Sprint 3
-## 29/05/23
+## 29/05
 <details><summary>Hernán</summary>
 <p>
 
@@ -2091,7 +2091,7 @@ El material del ISPC para creación de panel CRUD en Django no tiene informació
 <details><summary>Santiago</summary>
 <p>
 
-🗓️ 29/05/23
+🗓️ 29/05
 Buenas noches Santiago, este es el registro de lo que hice hoy:
 TAREAS REALIZADAS:
 estudié las tareas atribuidas al scrummaster 
@@ -2127,11 +2127,11 @@ agregar formulario de envío al forms
 </p>
 </details>
 
-## 30/05/23
+## 30/05
 <details><summary>Aylen</summary>
 <p>
 
-🗓️30/05/23
+🗓️30/05
 Mi resumen del día:
 
 TAREAS REALIZADAS:
@@ -2148,7 +2148,7 @@ Hoy siento que no me da la vida para hacer todo. Necesito más tiempo.
 <details><summary>Santiago</summary>
 <p>
 
-🗓️ 30/05/23
+🗓️ 30/05
 Buenas noches Santiago, este es el registro de lo que hice hoy:
 TAREAS REALIZADAS:
 revisé y cargué dailys a la wiki
@@ -2181,7 +2181,7 @@ PENDIENTES:
 <p>
 </details>
 
-## 31/05/23
+## 31/05
 <details><summary>Hernán</summary>
 <p>
 
