@@ -55,7 +55,7 @@ El Sprint 0 se trabajo de forma conjunta en diferentes reuniones.
 * Se repasó que esté todo terminado y subido al repositorio para dar por finalizado el Sprint 0.
 
 
-# Sprint 01
+# Sprint 1
 El Sprint 01 se trabajo de forma conjunta en diferentes reuniones y mayoritariamente de manera individual.
 Este es el registro de trabajo diario de cada integrante.
 
