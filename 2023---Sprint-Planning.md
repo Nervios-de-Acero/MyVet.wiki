@@ -69,3 +69,33 @@ Se realizó una reunión de todo el equipo para despejar dudas y realizar la org
 * Se estableció un límite hasta el día viernes 12/05 para repasar el contenido teórico, pudiendo consultar con el equipo y realizar reuniones si es necesario.
 * Se estableció el día sábado 13/05 como fecha tentativa para realizar una reunión general de avances.
 
+
+# :clipboard: Sprint 04 
+
+### :date: 05/06/2023
+
+## Objetivo: Funcionalidades completas (front + back integrado) Proyecto funcional
+
+### Backlog seleccionado:
+1 . TKM97 Crear Tablero de control para usuarios: Mostrar catálogo (mínimo 3 productos o servicios o suscripción). Seleccionar para comprar. santi
+Crear templates home y templates de cada endpoint (login-logout-registrarse-perfil-vista de usuarios, productos agregar y ver productos) Referenciar en la #TK96 
+2. TK98 Simular Pago con API Mercado Pago o similar. https://www.mercadopago.com.ar/developers/es/docs#online-payments
+3. TK99 Demo final en video con participación de todo el equipo describiendo todas las funcionalidades. (quien no explique en el mismo alguna de las funcionalidades/código/gestión del proyecto, no será tenido en cuenta para calificación)
+4 .TK106 crear componente favoritos y agregarle funcionalidad de agregar producto(misma lógica de lista de deseos), referenciar [HU32] Añadir o quitar productos de la lista de deseos 
+5. TKM100 agregar funcionalidad para filtrar por animal y categorías, agregar funcionalidad para filtrar por animal y se puede reutilizar la lógica para la #240 Filtrar por categorías (ya se creó)
+6. TKM101 crear template para componente perfil, referenciar en #TK 89 
+7 . TKM102 cambiar el endpoint para obtener los productos y rutear cada producto con su vista detallada, referenciar en #TK71 (Aylen)
+8. TKM103 hacer template de menú usuario y rutearle los componentes al menú  perfil, lista de deseos, favoritos, función logout, referenciar en #TK91
+9. TKM104 agregar icono usuario y carrito al navbar y rutearle el componente menu, referenciar #TK55 
+10. TKM105 hacer template de lista de deseos y darle funcionalidad para agregar producto, referenciar #TK74 
+11. TKM107 darle funcionalidad al botón emergencias, al hacer click lleve  a una llamada, sacarlo de la página de ecommerce
+https://rafarjonilla.com/tutorial/crear-enlace-html-para-llamar-por-telefono/
+11. TK108 - Refactorizar navbar y footer según el diseño sugerido por Yani, cambiar el ruteo para que el navbar y el footer del petshop sean distintos a los del resto de la página.
+12. TKM109 -  Crear y rutear el componente carrito en el frontend. Linkear con [HU39] (Santiago)
+13. TKM110 -  Crear clase carrito en el backend. Linkear con [HU39] 
+14. TKM111 - Implementar inicio de sesión y cierre de sesión 
+
+Observaciones:
+* Implementar API MercadoPago para simular pagos
+* En caso de no lograr la conexión con mp, podemos hacer con json que devuelva siempre la misma respuesta
+* El equipo se enfocara en sacar adelante todas las tareas de modificación del frontend ya que es mucho y uno solo se encargara de las que quedan del backend 
