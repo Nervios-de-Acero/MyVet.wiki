@@ -42,7 +42,7 @@ Otra cosa en la que falló el equipo fue dejar para último momento la realizaci
 * Sirvió dedicarle un par de días al estudio de lo teórico.
 * Dividirse por área en la que se sintieran más cómodos  sirvió mucho, ayudó a que se pudieran realizar mejor algunas tareas.
 
-** Sugerencias:
+### Sugerencias:
 * Enfocarse más en la tarea de uno, investigar específicamente primero y no dejar para el último
 * Tener más claras las tareas a realizar y a quién se le asignan, para que se pueda investigar sólo para esa tarea y resolver esos problemas.
 * Implementar las dailys en una planilla de excel, para poder identificar los bloqueantes en conjunto, resaltando palabras claves
