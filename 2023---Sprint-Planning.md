@@ -70,6 +70,40 @@ Se realizó una reunión de todo el equipo para despejar dudas y realizar la org
 * Se estableció el día sábado 13/05 como fecha tentativa para realizar una reunión general de avances.
 
 
+# :clipboard: Sprint 03 
+
+### :date: 22/05/2023
+
+## Objetivo: 
+1. Incorporar formularios reactivos de Registro y Login para la autenticación y formularios para la manipulación (Alta) de servicios/productos/suscripción, según el caso con sus respectivas validaciones.
+2. Definición de la Api Rest y los endpoints necesarios para las funcionalidades
+
+### Backlog seleccionado:
+####Tareas que quedaron colgadas del Sprint 2:
+1. Validaciones inicio de sesión y registro 
+2. Validaciones datos de envío
+3. Validación datos de tarjeta 
+4. Crear lista de deseos: las peticiones necesarias para consumir los datos de la API, validar los datos, procesarlos, mostrarlos en el frontend. (Ver APIs en ISPC) (Implementar como vista) -> Agregar icono correspondiente en el navbar 
+5. Favoritos: Crear las peticiones necesarias para consumir los datos de la API, validar los datos, procesarlos, mostrarlos en el frontend.  (Ver APIs en ISPC) (Implementar como vista) -> Agregar icono correspondiente en el navbar.
+6. Rutear vista detallada por producto.
+7. Implementar la parte lógica de filtros por categoría y filtros por animal.
+8. Terminar ABM con el panel de control de Django. 
+
+####Tareas específicas de este sprint: backend, frontend.
+1. Definición de la Api Rest y los endpoints necesarios para las funcionalidades de:
+2. Registro de usuarios.
+3. Login de usuarios.
+4. Registro / Alta de al menos 3 productos/servicios/suscripción ( solo desde el rol Administrador, mediante su panel de control).
+5. Tablero de control (Gestión) o Dashboard con módulos planteados en la maquetación del FrontEnd según proyecto: 
+6. El rol ADMIN pueda ver la lista de usuarios registrados y el listado de los productos/servicios/suscripción según corresponda.
+7. Revisar los formularios para ver si utilizamos los input types acorde al dato que se va a ingresar (https://developer.mozilla.org/es/docs/Web/HTML/Element/input).
+8. Deberán informar al usuario mediante mensajes personalizados (Validaciones) (Tareas 1 al 5 de lo que quedó del sprint 2)
+* NOTA IMPORTANTE **Deberán respetar los colores semánticos que propone Bootstrap, https://getbootstrap.com/docs/5.0/utilities/borders/** NOTA IMPORTANTE
+9. Conexión con el backend para el registro e inicio de sesión.
+10. Conexión con backend para almacenar los datos de los productos y detalles de producto en la DB a través del modelo en Django.
+11. Crear módulo usuario con componente menú de usuario desplegable. 
+
+
 # :clipboard: Sprint 04 
 
 ### :date: 05/06/2023
