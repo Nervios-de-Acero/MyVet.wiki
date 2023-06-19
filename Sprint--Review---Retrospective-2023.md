@@ -60,4 +60,28 @@ Otra cosa en la que falló el equipo fue dejar para último momento la realizaci
 * Se creó el archivo JSON con los respectivos endpoint, productos, categorías, tipo_animal.
 * No se logró realizar completamente el ABM con el panel de control de Django.
 
+# Sprint 3 Retrospective
+* Fue un sprint muy difícil porque había que lograr muchas cosas que requerían conocimientos que no teníamos. 
+* El material fue escaso y no se subió a tiempo, además no se explicaba cómo hacer cosas que se pedían en las rúbricas.
+* Fue muy complicado coordinar los tiempos de cada uno para estudiar y aprender los temas.
+* 15 días son muy poco tiempo.
+* Decayó la gestión del tiempo.
 
+
+## Sprint 3 Review
+* No se logró implementar el método de login, registro y logout con los endpoints del Backend.
+
+
+# Sprint 4 Retrospective
+* Fue un sprint muy difícil porque había que lograr muchas cosas que requerían conocimientos que no teníamos. 
+* El material fue escaso y no se subió a tiempo, además no se explicaba cómo hacer cosas que se pedían en las rúbricas.
+* Fue muy complicado coordinar los tiempos de cada uno para estudiar y aprender los temas.
+* 15 días son muy poco tiempo.
+* Decayó la gestión del tiempo.
+* Decayó la moral del grupo.
+* Mucha frustración. 
+
+
+## Sprint 4 Review
+* No se logró implementar la pasarela de pago.
+* No se logró la simulación de pago 
