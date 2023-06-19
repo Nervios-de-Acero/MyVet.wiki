@@ -32,3 +32,32 @@ Otra cosa en la que falló el equipo fue dejar para último momento la realizaci
 * No se logró implementar el componente de búsqueda por filtro.
 * Queda pendiente implementar el responsive de la página y algunos efectos y animaciones para los botones.
 * Se debe rutear el botón “Ver más” de cada producto
+
+# Sprint 2 Retrospective
+* Fue un sprint muy difícil porque había que lograr muchas cosas que requerían conocimientos que no teníamos. 
+* El material fue escaso y no se subió a tiempo, además no se explicaba cómo hacer cosas que se pedían en las rúbricas, como por ejemplo la integración de servicios.
+* Fue muy complicado coordinar los tiempos de cada uno para estudiar y aprender los temas.
+* 15 días son muy poco tiempo.
+* Mejoró la gestión del tiempo en algunos miembros y algunos aspectos.
+* Sirvió dedicarle un par de días al estudio de lo teórico.
+* Dividirse por área en la que se sintieran más cómodos  sirvió mucho, ayudó a que se pudieran realizar mejor algunas tareas.
+
+** Sugerencias:
+* Enfocarse más en la tarea de uno, investigar específicamente primero y no dejar para el último
+* Tener más claras las tareas a realizar y a quién se le asignan, para que se pueda investigar sólo para esa tarea y resolver esos problemas.
+* Implementar las dailys en una planilla de excel, para poder identificar los bloqueantes en conjunto, resaltando palabras claves
+
+## Sprint 2 Review
+* No se logró implementar el responsive en toda la página.
+* Se implementaron algunos efectos y animaciones en los botones.
+* Se logró el ruteo de varios componentes pero faltó el ruteo del producto hacia su vista detallada.
+* Se logró completar las tareas referentes a formularios, faltan agregarles sus respectivas validaciones.
+* Se crearon los componentes “Lista de deseos” y “Favoritos”, los cuales sólo consisten en los template y no se muestran en ningún lado.
+* Se crearon los componentes “promociones bancarias” y “tipos de envío” ambos con su respectivo ruteo.
+* Se crearon dinámicamente los productos, falta el ruteo.
+* Se creó modelo de datos en Django y se implementó Django-Admin.
+* Se crearon los template de filtros por categoría y filtros por animal, falta la parte lógica.
+* Se creó el archivo JSON con los respectivos endpoint, productos, categorías, tipo_animal.
+* No se logró realizar completamente el ABM con el panel de control de Django.
+
+
